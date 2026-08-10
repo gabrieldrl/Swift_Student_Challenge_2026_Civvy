@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.1",
+  "knowledgeBaseFile": "knowledge_base.json",
+  "embeddingsFile": "knowledge_embeddings.json",
+  "knowledgeBaseSha256": "110c5a23faeb8941492506d36cee45cf9cab2d71859831c71c65ba5b6da01006",
+  "embeddingsSha256": "0aef9ae2b3b10e6f95f1fada202d46cb1de588f53a5b8a7905461018011c89fa",
+  "generatedAt": "2026-02-18T17:15:51Z"
+}

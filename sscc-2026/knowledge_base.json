@@ -1,0 +1,3558 @@
+{
+  "schemaVersion": "1.1",
+  "generatedAt": "2026-02-18T10:20:49.846348Z",
+  "policyAreas": [
+    {
+      "id": "economy",
+      "label": "Economy"
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare"
+    },
+    {
+      "id": "environment",
+      "label": "Environment"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration"
+    },
+    {
+      "id": "social",
+      "label": "Social"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "economy.taxation.income_tax",
+      "label": "Income Tax",
+      "policyArea": "economy",
+      "aliases": [
+        "income tax",
+        "personal tax"
+      ]
+    },
+    {
+      "topicId": "economy.taxation.vat",
+      "label": "VAT",
+      "policyArea": "economy",
+      "aliases": [
+        "value added tax",
+        "sales tax"
+      ]
+    },
+    {
+      "topicId": "economy.taxation.wealth_tax",
+      "label": "Wealth Tax",
+      "policyArea": "economy",
+      "aliases": [
+        "wealth taxation",
+        "capital gains"
+      ]
+    },
+    {
+      "topicId": "economy.cost_of_living",
+      "label": "Cost of Living",
+      "policyArea": "economy",
+      "aliases": [
+        "living costs",
+        "inflation",
+        "prices"
+      ]
+    },
+    {
+      "topicId": "economy.employment",
+      "label": "Employment",
+      "policyArea": "economy",
+      "aliases": [
+        "jobs",
+        "workers rights",
+        "minimum wage"
+      ]
+    },
+    {
+      "topicId": "economy.public_spending",
+      "label": "Public Spending",
+      "policyArea": "economy",
+      "aliases": [
+        "government spending",
+        "budget"
+      ]
+    },
+    {
+      "topicId": "healthcare.nhs_funding",
+      "label": "NHS Funding",
+      "policyArea": "healthcare",
+      "aliases": [
+        "health spending",
+        "NHS budget"
+      ]
+    },
+    {
+      "topicId": "healthcare.waiting_times",
+      "label": "Waiting Times",
+      "policyArea": "healthcare",
+      "aliases": [
+        "NHS waiting lists",
+        "treatment delays"
+      ]
+    },
+    {
+      "topicId": "healthcare.workforce",
+      "label": "NHS Workforce",
+      "policyArea": "healthcare",
+      "aliases": [
+        "doctors",
+        "nurses",
+        "NHS staff"
+      ]
+    },
+    {
+      "topicId": "healthcare.primary_care",
+      "label": "Primary Care",
+      "policyArea": "healthcare",
+      "aliases": [
+        "GPs",
+        "general practice",
+        "family doctors"
+      ]
+    },
+    {
+      "topicId": "healthcare.social_care",
+      "label": "Social Care",
+      "policyArea": "healthcare",
+      "aliases": [
+        "elderly care",
+        "care homes"
+      ]
+    },
+    {
+      "topicId": "immigration.net_migration",
+      "label": "Net Migration",
+      "policyArea": "immigration",
+      "aliases": [
+        "migration numbers",
+        "immigration levels"
+      ]
+    },
+    {
+      "topicId": "immigration.border_security",
+      "label": "Border Security",
+      "policyArea": "immigration",
+      "aliases": [
+        "border control",
+        "small boats",
+        "channel crossings"
+      ]
+    },
+    {
+      "topicId": "immigration.asylum",
+      "label": "Asylum & Refugees",
+      "policyArea": "immigration",
+      "aliases": [
+        "refugees",
+        "asylum seekers"
+      ]
+    },
+    {
+      "topicId": "immigration.enforcement",
+      "label": "Enforcement",
+      "policyArea": "immigration",
+      "aliases": [
+        "deportation",
+        "removals",
+        "illegal immigration"
+      ]
+    },
+    {
+      "topicId": "environment.net_zero",
+      "label": "Net Zero",
+      "policyArea": "environment",
+      "aliases": [
+        "climate change",
+        "carbon emissions"
+      ]
+    },
+    {
+      "topicId": "environment.energy",
+      "label": "Energy Policy",
+      "policyArea": "environment",
+      "aliases": [
+        "renewables",
+        "oil and gas",
+        "nuclear"
+      ]
+    },
+    {
+      "topicId": "social.housing",
+      "label": "Housing",
+      "policyArea": "social",
+      "aliases": [
+        "homes",
+        "housebuilding",
+        "social housing"
+      ]
+    },
+    {
+      "topicId": "social.education",
+      "label": "Education",
+      "policyArea": "social",
+      "aliases": [
+        "schools",
+        "universities"
+      ]
+    },
+    {
+      "topicId": "social.crime",
+      "label": "Crime & Policing",
+      "policyArea": "social",
+      "aliases": [
+        "police",
+        "law and order"
+      ]
+    },
+    {
+      "topicId": "social.defense",
+      "label": "Defense",
+      "policyArea": "social",
+      "aliases": [
+        "military",
+        "NATO",
+        "armed forces"
+      ]
+    },
+    {
+      "topicId": "social.local_government",
+      "label": "Local Government",
+      "policyArea": "social",
+      "aliases": [
+        "councils",
+        "local elections"
+      ]
+    },
+    {
+      "topicId": "social.constitutional",
+      "label": "Constitutional Reform",
+      "policyArea": "social",
+      "aliases": [
+        "constitutional",
+        "electoral reform",
+        "voting age",
+        "House of Lords"
+      ]
+    },
+    {
+      "topicId": "social.foreign_policy",
+      "label": "Foreign Policy",
+      "policyArea": "social",
+      "aliases": [
+        "foreign policy",
+        "EU relations",
+        "trade deals",
+        "international relations"
+      ]
+    },
+    {
+      "topicId": "social.transport",
+      "label": "Transport & Infrastructure",
+      "policyArea": "social",
+      "aliases": [
+        "transport",
+        "rail",
+        "HS2",
+        "infrastructure",
+        "nationalization"
+      ]
+    },
+    {
+      "topicId": "social.welfare",
+      "label": "Welfare & Benefits",
+      "policyArea": "social",
+      "aliases": [
+        "welfare",
+        "universal credit",
+        "benefits",
+        "pensions",
+        "triple lock"
+      ]
+    },
+    {
+      "topicId": "social.equality",
+      "label": "Equality & Rights",
+      "policyArea": "social",
+      "aliases": [
+        "equality",
+        "LGBTQ",
+        "gender",
+        "rights",
+        "discrimination"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src_brookings_2026",
+      "title": "Back to the future? British politics in 2026",
+      "url": "https://www.brookings.edu/articles/back-to-the-future-british-politics-in-2026/",
+      "publisher": "Brookings Institution",
+      "publishedAt": "2026-02-04"
+    },
+    {
+      "sourceId": "src_ons_migration_2025",
+      "title": "Long-term international migration, provisional: year ending June 2025",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2025",
+      "publisher": "Office for National Statistics",
+      "publishedAt": "2025-11-27"
+    },
+    {
+      "sourceId": "src_bbc_migration_2025",
+      "title": "UK net migration drops sharply to 204,000 in year to June",
+      "url": "https://www.bbc.com/news/live/cn0g0xnr7klt",
+      "publisher": "BBC News",
+      "publishedAt": "2025-11-27"
+    },
+    {
+      "sourceId": "src_govuk_10year_health",
+      "title": "10 Year Health Plan for England: fit for the future",
+      "url": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future",
+      "publisher": "UK Government",
+      "publishedAt": "2025-07-03"
+    },
+    {
+      "sourceId": "src_guardian_nhs_2025",
+      "title": "Twelve key takeaways from Labour's 10-year NHS plan",
+      "url": "https://www.theguardian.com/society/2025/jul/03/twelve-key-takeaways-from-labours-10-year-nhs-plan",
+      "publisher": "The Guardian",
+      "publishedAt": "2025-07-03"
+    },
+    {
+      "sourceId": "src_bmj_nhs_2026",
+      "title": "After 18 months how is Labour performing on the NHS?",
+      "url": "https://www.bmj.com/content/392/bmj.s103",
+      "publisher": "BMJ",
+      "publishedAt": "2026-01-16"
+    },
+    {
+      "sourceId": "src_govuk_budget_2025",
+      "title": "Budget 2025",
+      "url": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
+      "publisher": "UK Government",
+      "publishedAt": "2025-11-28"
+    },
+    {
+      "sourceId": "src_bbc_budget_2025",
+      "title": "Budget 2025 summary: Key points from Rachel Reeves's second Budget",
+      "url": "https://www.bbc.com/news/articles/cj4w44w42j5o",
+      "publisher": "BBC News",
+      "publishedAt": "2025-11-26"
+    },
+    {
+      "sourceId": "src_govuk_employment_rights",
+      "title": "Employment Rights Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36",
+      "publisher": "UK Government",
+      "publishedAt": "2025-12-18"
+    },
+    {
+      "sourceId": "src_reuters_employment_2026",
+      "title": "UK labour reforms to cut hiring by one in three employers, survey shows",
+      "url": "https://www.reuters.com/business/world-at-work/uk-labour-reforms-cut-hiring-by-one-three-employers-survey-shows-2026-02-16/",
+      "publisher": "Reuters",
+      "publishedAt": "2026-02-16"
+    },
+    {
+      "sourceId": "src_govuk_border_security",
+      "title": "Border Security, Asylum and Immigration Act 2025",
+      "url": "https://www.gov.uk/government/collections/border-security-asylum-and-immigration-bill-2025",
+      "publisher": "UK Government",
+      "publishedAt": "2025-12-03"
+    },
+    {
+      "sourceId": "src_guardian_badenoch_2026",
+      "title": "Centrist ideas no longer wanted in Conservative party, says Kemi Badenoch",
+      "url": "https://www.theguardian.com/politics/2026/jan/28/centrist-ideas-no-longer-wanted-in-conservative-party-says-kemi-badenoch",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-01-28"
+    },
+    {
+      "sourceId": "src_guardian_reform_2026",
+      "title": "Nigel Farage unveils Reform UK frontbench team",
+      "url": "https://www.theguardian.com/politics/2026/feb/17/nigel-farage-unveils-reform-uk-frontbench-team",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-02-17"
+    },
+    {
+      "sourceId": "src_bbc_greens_drugs",
+      "title": "Drugs policy approach needs to change, Polanski says",
+      "url": "https://www.bbc.com/news/articles/ce8g7ymq959o",
+      "publisher": "BBC News",
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "sourceId": "src_guardian_greens_polling",
+      "title": "The Polanski effect? These charts reveal how much the Greens have advanced",
+      "url": "https://www.theguardian.com/politics/2026/jan/29/zack-polanski-effect-charts-reveal-greens-advance",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-01-29"
+    },
+    {
+      "sourceId": "src_libdems_growth",
+      "title": "Get Britain Growing Again",
+      "url": "https://www.libdems.org.uk/news/article/get-britain-growing-again",
+      "publisher": "Liberal Democrats",
+      "publishedAt": "2026-02-11"
+    },
+    {
+      "sourceId": "src_bbc_libdems_treasury",
+      "title": "Lib Dems plan to replace Treasury with growth department",
+      "url": "https://www.bbc.com/news/articles/cn71mlmjn5mo",
+      "publisher": "BBC News",
+      "publishedAt": "2026-02-11"
+    },
+    {
+      "sourceId": "src_yougov_favourability_2026",
+      "title": "Political favourability ratings, February 2026",
+      "url": "https://yougov.co.uk/politics/articles/54093-political-favourability-ratings-february-2026",
+      "publisher": "YouGov",
+      "publishedAt": "2026-02-12"
+    },
+    {
+      "sourceId": "src_govuk_cost_living_2026",
+      "title": "Help with the cost of living in 2026",
+      "url": "https://www.gov.uk/government/news/help-with-the-cost-of-living-in-2026",
+      "publisher": "UK Government",
+      "publishedAt": "2026-01-26"
+    },
+    {
+      "sourceId": "src_yougov_cost_living_2026",
+      "title": "Britons and the cost of living, January 2026",
+      "url": "https://yougov.co.uk/politics/articles/53823-britons-and-the-cost-of-living-january-2026",
+      "publisher": "YouGov",
+      "publishedAt": "2026-01-07"
+    },
+    {
+      "sourceId": "src_commons_netzero_2025",
+      "title": "The UK's plans and progress to reach net zero by 2050",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-9888/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2025-11-06"
+    },
+    {
+      "sourceId": "src_govuk_climate_plan_2025",
+      "title": "Climate plan captures clean energy benefits and boosts investment",
+      "url": "https://www.gov.uk/government/news/climate-plan-captures-clean-energy-benefits-and-boosts-investment",
+      "publisher": "UK Government",
+      "publishedAt": "2025-10-29"
+    },
+    {
+      "sourceId": "src_reuters_oil_gas_2025",
+      "title": "Britain eases opposition to new oil, gas permits",
+      "url": "https://www.reuters.com/business/energy/uk-government-allows-some-new-oil-gas-fields-holds-firm-taxes-2025-11-26/",
+      "publisher": "Reuters",
+      "publishedAt": "2025-11-26"
+    },
+    {
+      "sourceId": "src_drillordrop_onshore_2025",
+      "title": "Government ban on new onshore oil and gas licences",
+      "url": "https://drillordrop.com/2025/11/27/government-ban-on-new-onshore-oil-and-gas-licences/",
+      "publisher": "DrillOrDrop",
+      "publishedAt": "2025-11-27"
+    },
+    {
+      "sourceId": "src_carbonbrief_budget_2025",
+      "title": "UK budget 2025: Key climate and energy announcements",
+      "url": "https://www.carbonbrief.org/uk-budget-2025-key-climate-and-energy-announcements/",
+      "publisher": "Carbon Brief",
+      "publishedAt": "2025-11-26"
+    },
+    {
+      "sourceId": "src_bloomberg_housing_2026",
+      "title": "Starmer's New Homes Goal Is Unravelling as Housebuilding Slumps",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-17/starmer-s-new-homes-goal-is-unravelling-as-housebuilding-slumps",
+      "publisher": "Bloomberg",
+      "publishedAt": "2026-02-17"
+    },
+    {
+      "sourceId": "src_bbc_housing_target_2025",
+      "title": "Minister admits sharp rise needed to hit 1.5m housing target",
+      "url": "https://www.bbc.com/news/articles/c05867zv6q8o",
+      "publisher": "BBC News",
+      "publishedAt": "2025-12-08"
+    },
+    {
+      "sourceId": "src_govuk_planning_act_2025",
+      "title": "Landmark Planning and Infrastructure Bill becomes law",
+      "url": "https://www.gov.uk/government/news/landmark-planning-and-infrastructure-bill-becomes-law",
+      "publisher": "UK Government",
+      "publishedAt": "2025-12-18"
+    },
+    {
+      "sourceId": "src_nao_housing_2026",
+      "title": "Unlocking land for housing",
+      "url": "https://www.nao.org.uk/reports/unlocking-land-for-housing/",
+      "publisher": "National Audit Office",
+      "publishedAt": "2026-02-11"
+    },
+    {
+      "sourceId": "src_commons_vat_schools_2026",
+      "title": "VAT on private school fees",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10125/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2026-02-05"
+    },
+    {
+      "sourceId": "src_govuk_vat_schools_2024",
+      "title": "Private school fees — VAT measure",
+      "url": "https://www.gov.uk/government/publications/vat-on-private-school-fees/applying-vat-to-private-school-fees",
+      "publisher": "UK Government",
+      "publishedAt": "2024-10-30"
+    },
+    {
+      "sourceId": "src_govuk_tuition_fees_2026",
+      "title": "Changes to tuition fees: 2026 to 2027 academic year",
+      "url": "https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year",
+      "publisher": "UK Government",
+      "publishedAt": "2025-11-26"
+    },
+    {
+      "sourceId": "src_govuk_education_reform_2025",
+      "title": "Prime Minister unveils reforms to transform further and higher education",
+      "url": "https://www.gov.uk/government/news/prime-minister-unveils-reforms-to-transform-further-and-higher-education",
+      "publisher": "UK Government",
+      "publishedAt": "2025-09-30"
+    },
+    {
+      "sourceId": "src_reformuk_policies_2026",
+      "title": "Policies | Reform UK",
+      "url": "https://www.reformparty.uk/policies",
+      "publisher": "Reform UK",
+      "publishedAt": "2026-01-23"
+    },
+    {
+      "sourceId": "src_bbc_greens_landlords_2025",
+      "title": "Greens back plan to 'abolish' private landlords",
+      "url": "https://www.bbc.com/news/articles/cwy9zqzp44vo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-06"
+    },
+    {
+      "sourceId": "src_libdems_climate_2025",
+      "title": "For People, For Planet - Liberal Democrat proposals for Climate Policy",
+      "url": "https://www.libdems.org.uk/conference/papers/autumn-2025/for-people-for-planet",
+      "publisher": "Liberal Democrats",
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "sourceId": "src_govuk_sentencing_act_2026",
+      "title": "Sentencing Act ensuring punishment cuts crime gets Royal Assent",
+      "url": "https://www.gov.uk/government/news/sentencing-act-ensuring-punishment-cuts-crime-gets-royal-assent",
+      "publisher": "UK Government",
+      "publishedAt": "2026-01-22"
+    },
+    {
+      "sourceId": "src_govuk_police_workforce_2025",
+      "title": "Police workforce, England and Wales: 30 September 2025",
+      "url": "https://www.gov.uk/government/statistics/police-workforce-england-and-wales-30-september-2025/police-workforce-england-and-wales-30-september-2025",
+      "publisher": "UK Government",
+      "publishedAt": "2026-01-28"
+    },
+    {
+      "sourceId": "src_commons_police_strength_2026",
+      "title": "Police service strength",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/sn00634/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2026-01-27"
+    },
+    {
+      "sourceId": "src_guardian_defence_spending_2026",
+      "title": "Britain 'needs to go faster' on defence spending, Starmer",
+      "url": "https://www.theguardian.com/politics/2026/feb/16/britain-needs-to-go-faster-on-defence-spending-keir-starmer",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-02-16"
+    },
+    {
+      "sourceId": "src_reuters_defence_spending_2026",
+      "title": "Britain needs to step up defence spending faster, PM",
+      "url": "https://www.reuters.com/world/uk/uk-may-bring-forward-3-defence-spending-target-bbc-reports-2026-02-16/",
+      "publisher": "Reuters",
+      "publishedAt": "2026-02-16"
+    },
+    {
+      "sourceId": "src_govuk_defence_review_2025",
+      "title": "The Strategic Defence Review 2025 - Making Britain Safer",
+      "url": "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+      "publisher": "UK Government",
+      "publishedAt": "2025-07-08"
+    },
+    {
+      "sourceId": "src_govuk_armed_forces_bill_2026",
+      "title": "Armed Forces Bill 2026",
+      "url": "https://www.gov.uk/government/collections/armed-forces-bill-2026",
+      "publisher": "UK Government",
+      "publishedAt": "2026-01-15"
+    },
+    {
+      "sourceId": "src_bbc_votes_16_2026",
+      "title": "Bill to lower voting age to 16 to be introduced in Parliament",
+      "url": "https://www.bbc.com/news/articles/cly2jjvx466o",
+      "publisher": "BBC News",
+      "publishedAt": "2026-02-12"
+    },
+    {
+      "sourceId": "src_commons_voting_age_2026",
+      "title": "Voting age",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/sn01747/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2026-02-13"
+    },
+    {
+      "sourceId": "src_govuk_votes_16_2026",
+      "title": "Votes at 16",
+      "url": "https://www.gov.uk/government/publications/representation-of-the-people-bill-policy-summaries/votes-at-16",
+      "publisher": "UK Government",
+      "publishedAt": "2026-02-12"
+    },
+    {
+      "sourceId": "src_lords_library_hereditary_2025",
+      "title": "House of Lords (Hereditary Peers) Bill: Amendments",
+      "url": "https://lordslibrary.parliament.uk/house-of-lords-hereditary-peers-bill-amendments-made-in-the-house-of-lords/",
+      "publisher": "House of Lords Library",
+      "publishedAt": "2025-09-29"
+    },
+    {
+      "sourceId": "src_commons_uk_eu_reset_2025",
+      "title": "Resetting the UK's relationship with the European Union",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10207/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2025-03-05"
+    },
+    {
+      "sourceId": "src_guardian_eu_ties_2026",
+      "title": "Labour can win political argument for closer EU ties, says Rachel Reeves",
+      "url": "https://www.theguardian.com/politics/2026/feb/11/labour-political-argument-closer-eu-ties-rachel-reeves",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-02-11"
+    },
+    {
+      "sourceId": "src_commons_uk_india_fta_2026",
+      "title": "Progress on UK free trade agreement negotiations",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-9314/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2026-02-06"
+    },
+    {
+      "sourceId": "src_govuk_national_security_2025",
+      "title": "National Security Strategy 2025: Security for the British People in a Dangerous World",
+      "url": "https://www.gov.uk/government/publications/national-security-strategy-2025-security-for-the-british-people-in-a-dangerous-world/national-security-strategy-2025-security-for-the-british-people-in-a-dangerous-world-html",
+      "publisher": "UK Government",
+      "publishedAt": "2025-08-29"
+    },
+    {
+      "sourceId": "src_govuk_gbr_2025",
+      "title": "Great British Railways and the public ownership programme",
+      "url": "https://www.gov.uk/guidance/great-british-railways",
+      "publisher": "UK Government",
+      "publishedAt": "2025-12-08"
+    },
+    {
+      "sourceId": "src_business_travel_rail_2025",
+      "title": "UK government pushes ahead with rail nationalisation",
+      "url": "https://www.businesstravelnewseurope.com/Ground-Transport/UK-government-pushes-ahead-with-rail-nationalisation",
+      "publisher": "Business Travel News Europe",
+      "publishedAt": "2025-12-09"
+    },
+    {
+      "sourceId": "src_hs2_update_2026",
+      "title": "HS2 Project Update",
+      "url": "https://www.hs2.org.uk/what-is-hs2/hs2-project-update/",
+      "publisher": "HS2 Ltd",
+      "publishedAt": "2026-02-13"
+    },
+    {
+      "sourceId": "src_govuk_hs2_report_2025",
+      "title": "HS2 6-monthly report to Parliament: July 2025",
+      "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-july-2025",
+      "publisher": "UK Government",
+      "publishedAt": "2025-07-17"
+    },
+    {
+      "sourceId": "src_govuk_welfare_reform_2026",
+      "title": "Government reforms welfare system to support people into work",
+      "url": "https://www.gov.uk/government/news/government-reforms-welfare-system-to-support-people-into-work",
+      "publisher": "UK Government",
+      "publishedAt": "2026-02-09"
+    },
+    {
+      "sourceId": "src_commons_uc_changes_2025",
+      "title": "Changes to Universal Credit rates from April 2026",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10358/",
+      "publisher": "House of Commons Library",
+      "publishedAt": "2025-10-21"
+    },
+    {
+      "sourceId": "src_govuk_benefit_rates_2026",
+      "title": "Benefit and pension rates 2026 to 2027",
+      "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
+      "publisher": "UK Government",
+      "publishedAt": "2026-02-16"
+    },
+    {
+      "sourceId": "src_bbc_triple_lock_2025",
+      "title": "What is the triple lock and how much is the state pension",
+      "url": "https://www.bbc.com/news/articles/cq6m03ld7nvo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-22"
+    },
+    {
+      "sourceId": "src_govuk_pension_boost_2025",
+      "title": "Huge income boost for millions of pensioners and working people",
+      "url": "https://www.gov.uk/government/news/huge-income-boost-for-millions-of-pensioners-and-working-people",
+      "publisher": "UK Government",
+      "publishedAt": "2025-04-06"
+    },
+    {
+      "sourceId": "src_yahoo_lgbtq_hate_crime_2026",
+      "title": "UK Government moves to make LGBTQ+ hate crime an aggravated offence",
+      "url": "https://uk.news.yahoo.com/uk-government-moves-lgbtq-hate-145905522.html",
+      "publisher": "Yahoo UK News",
+      "publishedAt": "2026-02-17"
+    },
+    {
+      "sourceId": "src_stonewall_hate_crime_2026",
+      "title": "The law is changing to equalise the treatment of hate crime for LGBTQ people",
+      "url": "https://www.stonewall.org.uk/news/the-law-is-changing-to-equalise-the-treatment-of-hate-crime-for-lgbtq-people",
+      "publisher": "Stonewall",
+      "publishedAt": "2026-02-16"
+    },
+    {
+      "sourceId": "src_bbc_supreme_court_2025",
+      "title": "UK Supreme Court rules legal definition of a woman is based on biological sex",
+      "url": "https://www.bbc.com/news/live/cvgq9ejql39t",
+      "publisher": "BBC News",
+      "publishedAt": "2025-04-16"
+    },
+    {
+      "sourceId": "src_cipd_equality_act_2025",
+      "title": "Supreme Court clarifies definition of 'sex' in Equality Act",
+      "url": "https://www.cipd.org/uk/views-and-insights/thought-leadership/insight/definition-sex-equality-act/",
+      "publisher": "CIPD",
+      "publishedAt": "2025-04-17"
+    },
+    {
+      "sourceId": "src_guardian_gender_guidance_2026",
+      "title": "What is the new gender guidance for schools and colleges in England",
+      "url": "https://www.theguardian.com/education/2026/feb/13/what-is-new-gender-guidance-schools-colleges-england-explainer",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-02-13"
+    },
+    {
+      "sourceId": "src_govuk_gender_guidance_2026",
+      "title": "Including guidance on children who are questioning their gender in KCSIE",
+      "url": "https://www.gov.uk/government/publications/including-guidance-on-children-who-are-questioning-their-gender-in-kcsie/including-guidance-on-children-who-are-questioning-their-gender-in-keeping-children-safe-in-education-kcsie",
+      "publisher": "UK Government",
+      "publishedAt": "2026-02-12"
+    },
+    {
+      "sourceId": "src_con_borders_2025",
+      "title": "Controlling immigration",
+      "url": "https://www.conservatives.com/news/controlling-immigration",
+      "publisher": "Conservative Party",
+      "publishedAt": "2025-10-08"
+    },
+    {
+      "sourceId": "src_bbc_con_golden_rule_2025",
+      "title": "Badenoch to set out new rule to cut borrowing and taxes",
+      "url": "https://www.bbc.com/news/articles/c39r8k27rm9o",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-08"
+    },
+    {
+      "sourceId": "src_bmj_doctor_strike_2025",
+      "title": "Plan to ban doctors from striking is resurrected by Conservative Party",
+      "url": "https://www.bmj.com/content/391/bmj.r2138",
+      "publisher": "BMJ",
+      "publishedAt": "2025-10-09"
+    },
+    {
+      "sourceId": "src_bbc_con_housing_2025",
+      "title": "Conservatives pledge £5,000 tax rebate for young home buyers",
+      "url": "https://www.bbc.com/news/articles/c4gzv9j78dyo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-06"
+    },
+    {
+      "sourceId": "src_guardian_ref_ilr_2025",
+      "title": "Farage vows to scrap settled status",
+      "url": "https://www.theguardian.com/politics/2025/sep/22/farage-vows-to-scrap-settled-status-placing-thousands-at-risk-of-deportation",
+      "publisher": "The Guardian",
+      "publishedAt": "2025-09-22"
+    },
+    {
+      "sourceId": "src_guardian_ref_healthcare_2026",
+      "title": "Reform UK's private health insurance plan would cost £1.7bn",
+      "url": "https://www.theguardian.com/society/2026/jan/24/reform-uks-private-health-insurance-plan-would-cost-17bn-streeting-to-say",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-01-24"
+    },
+    {
+      "sourceId": "src_bbc_ref_welfare_2026",
+      "title": "Reform UK would reimpose two-child benefit cap",
+      "url": "https://www.bbc.com/news/articles/c5yrgp0pjlvo",
+      "publisher": "BBC News",
+      "publishedAt": "2026-02-18"
+    },
+    {
+      "sourceId": "greenparty_energy_manifesto",
+      "title": "Powering Up Fairer, Greener Energy - Green Party Manifesto",
+      "url": "https://greenparty.org.uk/about/our-manifesto/powering-up-fairer-greener-energy/",
+      "publisher": "Green Party",
+      "publishedAt": "2024-06-01",
+      "type": "manifesto"
+    },
+    {
+      "sourceId": "bbc_libdem_ae_2026",
+      "title": "Lib Dems set out plan to end 12-hour A&E waits",
+      "url": "https://www.bbc.com/news/articles/cj0nmj8r6g6o",
+      "publisher": "BBC News",
+      "publishedAt": "2026-01-13",
+      "type": "news"
+    },
+    {
+      "sourceId": "bbc_libdem_asylum_2025",
+      "title": "Lib Dems want to use wartime powers to clear asylum backlog",
+      "url": "https://www.bbc.com/news/articles/ckg6dd8207ro",
+      "publisher": "BBC News",
+      "publishedAt": "2025-09-20",
+      "type": "news"
+    },
+    {
+      "sourceId": "bbc_conservative_climate_2025",
+      "title": "Tories pledge to scrap landmark climate legislation",
+      "url": "https://www.bbc.com/news/articles/czrp2k3m3deo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-02",
+      "type": "news"
+    },
+    {
+      "sourceId": "greenparty_economy_manifesto",
+      "title": "Creating a Fairer, Greener Economy",
+      "publisher": "Green Party",
+      "url": "https://greenparty.org.uk/about/our-manifesto/creating-a-fairer-greener-economy/",
+      "publishedAt": "2024-06-01",
+      "type": "manifesto"
+    },
+    {
+      "sourceId": "greenparty_healthcare_manifesto",
+      "title": "Building a Fairer, Healthier Country",
+      "publisher": "Green Party",
+      "url": "https://greenparty.org.uk/about/our-manifesto/building-a-fairer-healthier-country/",
+      "publishedAt": "2024-06-01",
+      "type": "manifesto"
+    },
+    {
+      "sourceId": "greenparty_asylum_policy_2021",
+      "title": "Refugee and Asylum Policy",
+      "publisher": "Green Party",
+      "url": "https://migration.greenparty.org.uk/refugee-and-asylum-policy/",
+      "publishedAt": "2021-10-01",
+      "type": "policy_document"
+    },
+    {
+      "sourceId": "bbc_con_doctor_strike_ban_2025",
+      "title": "Tories would ban strikes by NHS doctors - Badenoch",
+      "url": "https://www.bbc.com/news/articles/c1kz3d9d9vzo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-07-27",
+      "type": "news"
+    },
+    {
+      "sourceId": "bbc_libdem_ae_plan_2026",
+      "title": "Lib Dems set out plan to end 12-hour A&E waits",
+      "url": "https://www.bbc.com/news/articles/cj0nmj8r6g6o",
+      "publisher": "BBC News",
+      "publishedAt": "2026-01-13",
+      "type": "news"
+    },
+    {
+      "sourceId": "bbc_con_borders_plan_2025",
+      "title": "Tories pledge to remove 750,000 migrants under borders plan",
+      "url": "https://www.bbc.com/news/articles/c708g5x2yqzo",
+      "publisher": "BBC News",
+      "publishedAt": "2025-10-05",
+      "type": "news"
+    },
+    {
+      "sourceId": "guardian_libdem_growth_dept_2026",
+      "title": "Lib Dems plan to scrap Treasury for new 'department for growth'",
+      "url": "https://www.theguardian.com/politics/2026/feb/11/lib-dems-plan-scrap-treasury-new-department-for-growth",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-02-11",
+      "type": "news"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "chunk_lab_immigration_netmig_2026",
+      "party": "labour",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.net_migration"
+      ],
+      "text": "Labour government has overseen a 69% year-on-year drop in net migration to 204,000 in the year ending June 2025, down from 660,000 the previous year and nearly 80% below the peak of 906,000 in 2023. The Office for National Statistics (ONS) reported the decline in February 2026. Conservative-era visa restrictions came into effect before Labour took office in July 2024. Labour established the Border Security Command on July 7, 2024, led by former police and security chief Martin Hewitt, to tackle small boat crossings and organized immigration crime.",
+      "keywords": [
+        "net migration",
+        "204000",
+        "visa restrictions",
+        "immigration decline"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_netmig_01",
+          "sourceId": "src_ons_migration_2025",
+          "evidenceSnippet": "The provisional net migration estimate for YE June 2025 for non-EU+ nationals was positive 383,000, continuing a downward trend since 2022. Net migration was 204,000 in the year ending June 2025."
+        },
+        {
+          "refId": "ref_lab_netmig_02",
+          "sourceId": "src_bbc_migration_2025",
+          "evidenceSnippet": "Net migration has fallen nearly 80% from its peak. Migration added 204,000 people to the UK's population between July 2024 and June 2025, down more than 400,000 people on the year before."
+        },
+        {
+          "refId": "ref_lab_netmig_03",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "Spooked by Reform, Labour may have cut net migration too far. By then, annual net migration will likely have fallen to 100,000, perhaps even lower."
+        }
+      ],
+      "citationMap": {
+        "net migration": [
+          "ref_lab_netmig_01",
+          "ref_lab_netmig_02"
+        ],
+        "204,000": [
+          "ref_lab_netmig_01",
+          "ref_lab_netmig_02"
+        ],
+        "69% drop": [
+          "ref_lab_netmig_02"
+        ],
+        "peak of 906,000": [
+          "ref_lab_netmig_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_immigration_netmig_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_immigration_border_2026",
+      "party": "labour",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.border_security",
+        "immigration.enforcement"
+      ],
+      "text": "Labour established the Border Security Command on July 7, 2024, led by the Home Secretary, to provide strategic leadership across the border security system and disrupt organized crime groups. The Border Security, Asylum and Immigration Act 2025, which received Royal Assent in December 2025, gives law enforcement new powers to take down criminal smuggling gangs. Between February 2025 and January 2026, 41,307 people were detected arriving by small boat.",
+      "keywords": [
+        "Border Security Command",
+        "small boats",
+        "smuggling gangs",
+        "organized crime"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_border_01",
+          "sourceId": "src_govuk_border_security",
+          "evidenceSnippet": "The Border Security Command provides strategic leadership across the border security system to disrupt the activity of organised crime groups. The Act provides the framework which enables the Border Security Commander to fulfil their role."
+        },
+        {
+          "refId": "ref_lab_border_02",
+          "sourceId": "src_bbc_migration_2025",
+          "evidenceSnippet": "From February 2025 to January 2026, a total of 41,307 people were detected arriving by small boat to the UK."
+        }
+      ],
+      "citationMap": {
+        "Border Security Command": [
+          "ref_lab_border_01"
+        ],
+        "July 7, 2024": [
+          "ref_lab_border_01"
+        ],
+        "toughest powers yet": [
+          "ref_lab_border_01"
+        ],
+        "41,307 people": [
+          "ref_lab_border_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_immigration_border_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_health_10year_2026",
+      "party": "labour",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.nhs_funding",
+        "healthcare.primary_care"
+      ],
+      "text": "Labour published its 10 Year Health Plan in July 2025, promising three shifts: from hospital to community care, from analogue to digital systems, and from treating sickness to preventing ill health. The plan aims to provide more services locally rather than in hospitals, with minimum employment standards for NHS staff by 2026. Health spending will grow by only 2.8% per year in real terms between 2025-29, lower than the historic average of 3.7%.",
+      "keywords": [
+        "10 Year Health Plan",
+        "community care",
+        "digital",
+        "prevention",
+        "NHS funding"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_health_01",
+          "sourceId": "src_govuk_10year_health",
+          "evidenceSnippet": "It sets out how the government will reinvent the NHS through 3 radical shifts: hospital to community; analogue to digital; sickness to prevention. This is a plan to create a new model of care, fit for the future."
+        },
+        {
+          "refId": "ref_lab_health_02",
+          "sourceId": "src_guardian_nhs_2025",
+          "evidenceSnippet": "The 10-year NHS plan aims to make healthcare more digital, focus on preventing ill health and provide more services locally, rather than in hospitals."
+        },
+        {
+          "refId": "ref_lab_health_03",
+          "sourceId": "src_bmj_nhs_2026",
+          "evidenceSnippet": "Health spending will grow by 2.8% a year in real terms between 2025-26 and 2028-29—lower than the historic average (3.7%) and much lower than during Labour's previous governments."
+        }
+      ],
+      "citationMap": {
+        "10 Year Health Plan": [
+          "ref_lab_health_01",
+          "ref_lab_health_02"
+        ],
+        "three radical shifts": [
+          "ref_lab_health_01"
+        ],
+        "2.8% per year": [
+          "ref_lab_health_03"
+        ],
+        "historic average of 3.7%": [
+          "ref_lab_health_03"
+        ]
+      },
+      "embeddingRef": "emb_lab_health_10year_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_health_waiting_2026",
+      "party": "labour",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.waiting_times"
+      ],
+      "text": "The government has committed to meeting the NHS constitutional standard of 92% of patients waiting less than 18 weeks for elective care by 2029. Currently, only 61.8% of patients meet this threshold, with over 7 million people on waiting lists since August 2022. The government states to have cut waiting lists by 330,000 since taking office, though progress remains slow.",
+      "keywords": [
+        "waiting times",
+        "18 weeks",
+        "7 million",
+        "waiting lists",
+        "elective care"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_waiting_01",
+          "sourceId": "src_bmj_nhs_2026",
+          "evidenceSnippet": "The NHS has a target that only 1% of patients should be on a waiting list for a diagnostic test for more than six weeks. But it has not met this standard since before the pandemic. Since August 2022, numbers awaiting consultant-led elective treatment have remained above 7 million, with 61.8% currently waiting under the 18-week threshold."
+        },
+        {
+          "refId": "ref_lab_waiting_02",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "This government has cut waiting lists by more than 330,000, with hundreds of thousands more people treated within 18 weeks."
+        }
+      ],
+      "citationMap": {
+        "92% of patients": [
+          "ref_lab_waiting_01"
+        ],
+        "2029": [
+          "ref_lab_waiting_01"
+        ],
+        "61.8%": [
+          "ref_lab_waiting_01"
+        ],
+        "7 million": [
+          "ref_lab_waiting_01"
+        ],
+        "330,000": [
+          "ref_lab_waiting_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_health_waiting_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_econ_budget_2026",
+      "party": "labour",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.taxation.income_tax",
+        "economy.taxation.wealth_tax",
+        "economy.public_spending"
+      ],
+      "text": "Chancellor Rachel Reeves delivered the Autumn Budget 2025 on November 26, announcing £26 billion of tax rises that took the UK tax burden to a record high. The budget protected £120 billion increase in departmental capital spending. The government had previously scrapped plans for a income tax increase.",
+      "keywords": [
+        "Autumn Budget 2025",
+        "£26 billion tax rises",
+        "Rachel Reeves",
+        "record tax burden"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_budget_01",
+          "sourceId": "src_govuk_budget_2025",
+          "evidenceSnippet": "The Budget has protected an increase of over £120 billion in departmental capital spending, compared with previous plans. The Chancellor said that the 2025 Autumn Budget is 'a Budget for fair taxes, strong public services, and a stable economy.'"
+        },
+        {
+          "refId": "ref_lab_budget_02",
+          "sourceId": "src_bbc_budget_2025",
+          "evidenceSnippet": "Changes to tax, pensions and welfare - here's what you need to know from Rachel Reeves' second Budget. Despite better-than-expected economic forecasts, the Autumn Budget announced £26 billion of tax rises - taking the UK tax burden to a record high."
+        },
+        {
+          "refId": "ref_lab_budget_03",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "As 2025 drew to a close, perhaps the most humiliating episode came when the chancellor, who had been preparing the electorate for a manifesto-breaking increase in income tax, scrapped the plan amid fears it would alienate both voters and the government's own MPs."
+        }
+      ],
+      "citationMap": {
+        "November 26": [
+          "ref_lab_budget_01"
+        ],
+        "£26 billion": [
+          "ref_lab_budget_02"
+        ],
+        "record high": [
+          "ref_lab_budget_02"
+        ],
+        "£120 billion": [
+          "ref_lab_budget_01"
+        ],
+        "scrapped": [
+          "ref_lab_budget_03"
+        ]
+      },
+      "embeddingRef": "emb_lab_econ_budget_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_econ_costliving_2026",
+      "party": "labour",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.cost_of_living",
+        "economy.employment"
+      ],
+      "text": "From April 2026, the government is taking an average of £150 off energy bills for all households and providing a 6.2% above-inflation income boost to the universal credit standard allowance. The National Living Wage increased from £11.44 to £12.21 per hour for 2025/26.",
+      "keywords": [
+        "cost of living",
+        "energy bills",
+        "£150",
+        "universal credit",
+        "National Living Wage",
+        "£12.21"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_costliving_01",
+          "sourceId": "src_govuk_cost_living_2026",
+          "evidenceSnippet": "From April 2026, we are taking an average of £150 of costs off energy bills for all households, helping people manage the cost of keeping their homes warm."
+        },
+        {
+          "refId": "ref_lab_costliving_02",
+          "sourceId": "src_yougov_cost_living_2026",
+          "evidenceSnippet": "Net approval of the government's handling of the cost of living reaches its lowest level since YouGov began tracking in October 2022."
+        }
+      ],
+      "citationMap": {
+        "April 2026": [
+          "ref_lab_costliving_01"
+        ],
+        "£150": [
+          "ref_lab_costliving_01"
+        ],
+        "6.2%": [
+          "ref_lab_costliving_01"
+        ],
+        "lowest level": [
+          "ref_lab_costliving_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_econ_costliving_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_employment_2026",
+      "party": "labour",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.employment"
+      ],
+      "text": "The Employment Rights Act 2025 became law on December 18, 2025, introducing changes to employment law in England, Scotland and Wales. Implementation will occur in phases from April 2026 through January 2027 as part of Labour's 'Plan to Make Work Pay.' The Act includes changes to statutory trade union recognition and electronic balloting.",
+      "keywords": [
+        "Employment Rights Act 2025",
+        "workers rights",
+        "trade unions",
+        "hiring cuts"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_employment_01",
+          "sourceId": "src_govuk_employment_rights",
+          "evidenceSnippet": "Employment Rights Act 2025 became law on 18 December 2025. The Act will introduce additions and amendments to existing legislation. It will be implemented in phases beginning April 2026 through January 2027."
+        },
+        {
+          "refId": "ref_lab_employment_02",
+          "sourceId": "src_reuters_employment_2026",
+          "evidenceSnippet": "More than one in three UK employers plan to cut their hiring of permanent staff due to costs introduced by the government's labour law reforms."
+        }
+      ],
+      "citationMap": {
+        "December 18, 2025": [
+          "ref_lab_employment_01"
+        ],
+        "biggest changes": [
+          "ref_lab_employment_01"
+        ],
+        "April 2026": [
+          "ref_lab_employment_01"
+        ],
+        "one in three": [
+          "ref_lab_employment_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_employment_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_local_elections_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.local_government"
+      ],
+      "text": "The government announced plans in December 2024 to reorganize local government and initially postpone 30 local council elections scheduled for May 2026. On February 16, 2026, the government reversed this decision after Reform UK launched a legal challenge. Over 4,850 councillors will now be elected on May 7, 2026.",
+      "keywords": [
+        "local elections",
+        "May 2026",
+        "U-turn",
+        "Reform UK",
+        "local government reorganisation"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_local_01",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "Ditching plans to delay votes in 30 English councils gives Nigel Farage chance to capitalise on Labour unpopularity. The elections are on in the latest U-turn by Labour, after Reform UK had begun a legal challenge."
+        }
+      ],
+      "citationMap": {
+        "December 2024": [
+          "ref_lab_local_01"
+        ],
+        "February 16, 2026": [
+          "ref_lab_local_01"
+        ],
+        "Reform UK": [
+          "ref_lab_local_01"
+        ],
+        "4,850 councillors": [
+          "ref_lab_local_01"
+        ],
+        "May 7, 2026": [
+          "ref_lab_local_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_local_elections_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ref_frontbench_2026",
+      "party": "reform",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.public_spending"
+      ],
+      "text": "On February 17, 2026, Reform UK announced its first frontbench team. Robert Jenrick was named as the party's pick for chancellor, Zia Yusuf was given the home affairs brief, and Richard Tice will head up business, trade and energy policies. Tice proposed a new department aimed at increasing economic growth to 4% of GDP. The party announced plans to 'rip up the Equality Act.'",
+      "keywords": [
+        "frontbench team",
+        "Robert Jenrick",
+        "Zia Yusuf",
+        "Richard Tice",
+        "4% GDP growth",
+        "Equality Act"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_ref_front_01",
+          "sourceId": "src_guardian_reform_2026",
+          "evidenceSnippet": "Leader says move should end claims of one-man band and shows party is 'creating a machine for government.' Nigel Farage unveiled Reform UK's first frontbench team on February 17, 2026."
+        },
+        {
+          "refId": "ref_ref_front_02",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "Mr Tice will head up Reform's business, trade and energy policies, and proposed a new 'super department' aimed at increasing growth to 4% of GDP. Reform UK announced plans to rip up Equality Act."
+        }
+      ],
+      "citationMap": {
+        "February 17, 2026": [
+          "ref_ref_front_01"
+        ],
+        "one-man band": [
+          "ref_ref_front_01"
+        ],
+        "Robert Jenrick": [
+          "ref_ref_front_01"
+        ],
+        "4% of GDP": [
+          "ref_ref_front_02"
+        ],
+        "Equality Act": [
+          "ref_ref_front_02"
+        ]
+      },
+      "embeddingRef": "emb_ref_frontbench_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_drugs_2026",
+      "party": "green",
+      "policyArea": "social",
+      "topicIds": [
+        "social.crime"
+      ],
+      "text": "Green Party leader Zack Polanski has called for a fundamental change in UK drugs policy, advocating for a 'public health approach' with responsibly regulated drug markets. He argues that the current system pushes drug use into illegality and criminalizes users. Polanski has reiterated his backing for the legalization of drugs, positioning the Greens as the only party among the five supporting drug law reform.",
+      "keywords": [
+        "drugs policy",
+        "legalization",
+        "public health approach",
+        "Zack Polanski"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_grn_drugs_01",
+          "sourceId": "src_bbc_greens_drugs",
+          "evidenceSnippet": "The Green Party leader of England and Wales says there needs to be a 'public health approach' as he reiterates his backing for the legalisation of drugs."
+        }
+      ],
+      "citationMap": {
+        "public health approach": [
+          "ref_grn_drugs_01"
+        ],
+        "legalization": [
+          "ref_grn_drugs_01"
+        ],
+        "Zack Polanski": [
+          "ref_grn_drugs_01"
+        ]
+      },
+      "embeddingRef": "emb_grn_drugs_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_defense_2026",
+      "party": "green",
+      "policyArea": "social",
+      "topicIds": [
+        "social.defense"
+      ],
+      "text": "Zack Polanski, the Green Party leader, has advocated for the UK to leave NATO and dismantle its defense alliance. This distinguishes the Greens from all other UK parties, which support continued NATO membership. The policy reflects the party's anti-militarist stance and focus on peace initiatives.",
+      "keywords": [
+        "NATO",
+        "leave NATO",
+        "defense",
+        "anti-militarist",
+        "Zack Polanski"
+      ],
+      "confidence": 0.89,
+      "sourceRefs": [
+        {
+          "refId": "ref_grn_def_01",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "Exclusive: Green party leader advocates leaving Nato and says Britain should wean itself off its defense alliance and dismantle it."
+        }
+      ],
+      "citationMap": {
+        "leave NATO": [
+          "ref_grn_def_01"
+        ],
+        "dismantle": [
+          "ref_grn_def_01"
+        ]
+      },
+      "embeddingRef": "emb_grn_defense_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_economy_2026",
+      "party": "libdem",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.public_spending"
+      ],
+      "text": "Liberal Democrat Treasury Spokesperson and Deputy Leader Daisy Cooper unveiled a plan to 'Get Britain Growing Again' on February 11, 2026. The proposal includes replacing the Treasury with a dedicated growth department to end what the party calls the 'doom loop' of 'short-term Treasury tax grabs.' This represents a fundamental restructuring of how economic policy would be managed under a Lib Dem government.",
+      "keywords": [
+        "Daisy Cooper",
+        "Get Britain Growing Again",
+        "Treasury",
+        "growth department",
+        "economic policy"
+      ],
+      "confidence": 0.9,
+      "sourceRefs": [
+        {
+          "refId": "ref_ld_econ_01",
+          "sourceId": "src_libdems_growth",
+          "evidenceSnippet": "Liberal Democrat Treasury Spokesperson and Deputy Leader Daisy Cooper MP has today unveiled a radical plan to 'Get Britain Growing Again' to end the cost of living crisis."
+        },
+        {
+          "refId": "ref_ld_econ_02",
+          "sourceId": "src_bbc_libdems_treasury",
+          "evidenceSnippet": "The party's deputy leader says the move would end the 'doom loop' of 'short-term Treasury tax grabs.' Lib Dems plan to replace Treasury with growth department."
+        }
+      ],
+      "citationMap": {
+        "February 11, 2026": [
+          "ref_ld_econ_01"
+        ],
+        "Daisy Cooper": [
+          "ref_ld_econ_01"
+        ],
+        "Get Britain Growing Again": [
+          "ref_ld_econ_01"
+        ],
+        "replace the Treasury": [
+          "ref_ld_econ_02"
+        ],
+        "doom loop": [
+          "ref_ld_econ_02"
+        ]
+      },
+      "embeddingRef": "emb_ld_economy_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_elections_2026",
+      "party": "libdem",
+      "policyArea": "social",
+      "topicIds": [
+        "social.local_government"
+      ],
+      "text": "The Liberal Democrats opposed the government's attempt to postpone 30 local elections in May 2026. On February 16, 2026, the government reversed this decision after Reform UK launched a legal challenge. The elections proceeded as scheduled on May 7, 2026.",
+      "keywords": [
+        "Ed Davey",
+        "local elections",
+        "U-turn",
+        "stitch-up",
+        "Labour criticism"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_ld_elec_01",
+          "sourceId": "src_brookings_2026",
+          "evidenceSnippet": "The Liberal Democrats have fought tooth and nail to stop this stitch-up and the Government has been forced into a humiliating U-turn. Ed Davey: 'Keir Starmer, you have two choices now – sort your warring party out. The country just can't afford another three and half years of this dysfunctional soap opera.'"
+        }
+      ],
+      "citationMap": {
+        "tooth and nail": [
+          "ref_ld_elec_01"
+        ],
+        "stitch-up": [
+          "ref_ld_elec_01"
+        ],
+        "humiliating U-turn": [
+          "ref_ld_elec_01"
+        ],
+        "dysfunctional soap opera": [
+          "ref_ld_elec_01"
+        ]
+      },
+      "embeddingRef": "emb_ld_elections_2026",
+      "updatedAt": "2026-02-18T00:00:00Z",
+      "createdAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_climate_netzero_2026",
+      "party": "labour",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.net_zero"
+      ],
+      "text": "Labour published its Carbon Budget and Growth Delivery Plan on October 29, 2025, setting out the UK's revised plan for meeting the net zero target by 2050. The government signed a UK-California climate agreement in February 2026 to support global decarbonization.",
+      "keywords": [
+        "net zero",
+        "Carbon Budget",
+        "Growth Delivery Plan",
+        "2050",
+        "climate agreement"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_climate_01",
+          "sourceId": "src_commons_netzero_2025",
+          "evidenceSnippet": "The government published its revised plan for meeting the UK's net zero target, the Carbon Budget and Growth Delivery Plan, on 29 October 2025."
+        },
+        {
+          "refId": "ref_lab_climate_02",
+          "sourceId": "src_govuk_climate_plan_2025",
+          "evidenceSnippet": "Working families and businesses will benefit from clean energy and climate action, as the government seizes the opportunities of the clean energy transition."
+        }
+      ],
+      "citationMap": {
+        "Carbon Budget and Growth Delivery Plan": [
+          "ref_lab_climate_01"
+        ],
+        "October 29, 2025": [
+          "ref_lab_climate_01",
+          "ref_lab_climate_02"
+        ],
+        "net zero target by 2050": [
+          "ref_lab_climate_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_climate_netzero_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_energy_oilgas_2026",
+      "party": "labour",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.energy"
+      ],
+      "text": "In the Autumn Budget 2025, Labour eased its opposition to new oil and gas permits, adopting a more pragmatic licensing policy while maintaining the windfall tax on energy companies. The government confirmed a ban on new onshore oil and gas licences in England on November 27, 2025, and launched the 'Building the North Sea's Energy Future' consultation. The policy shift aims to balance energy security with climate commitments.",
+      "keywords": [
+        "oil and gas",
+        "North Sea",
+        "windfall tax",
+        "onshore ban",
+        "energy security"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_energy_01",
+          "sourceId": "src_reuters_oil_gas_2025",
+          "evidenceSnippet": "If the levy stays in place beyond 2026, projects will stall and jobs will vanish, no matter how pragmatic licensing policy becomes."
+        },
+        {
+          "refId": "ref_lab_energy_02",
+          "sourceId": "src_drillordrop_onshore_2025",
+          "evidenceSnippet": "The UK government has confirmed there will be no new licences for onshore oil and gas in England."
+        },
+        {
+          "refId": "ref_lab_energy_03",
+          "sourceId": "src_carbonbrief_budget_2025",
+          "evidenceSnippet": "The policy changes are expected to cut typical household bills by around £134 per year, amid intense political scrutiny of energy prices."
+        }
+      ],
+      "citationMap": {
+        "Autumn Budget 2025": [
+          "ref_lab_energy_01",
+          "ref_lab_energy_03"
+        ],
+        "eased opposition": [
+          "ref_lab_energy_01"
+        ],
+        "onshore ban": [
+          "ref_lab_energy_02"
+        ],
+        "November 27, 2025": [
+          "ref_lab_energy_02"
+        ],
+        "£134": [
+          "ref_lab_energy_03"
+        ]
+      },
+      "embeddingRef": "emb_lab_energy_oilgas_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_housing_target_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.housing"
+      ],
+      "text": "Labour's pledge to build 1.5 million homes in England by 2029 (300,000 per year) faces challenges as housebuilding reached a 12-year low in February 2026. Housing Secretary Steve Reed stated in December 2025 that increased construction would be needed to meet the target. The National Audit Office examined whether government efforts to increase land supply will help deliver the target.",
+      "keywords": [
+        "1.5 million homes",
+        "300,000 per year",
+        "housebuilding",
+        "12-year low",
+        "Steve Reed"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_housing_01",
+          "sourceId": "src_bloomberg_housing_2026",
+          "evidenceSnippet": "Labour's pledge to build 1.5 million homes in England by the end of the parliament requires construction to bounce back to levels not seen since 2007."
+        },
+        {
+          "refId": "ref_lab_housing_02",
+          "sourceId": "src_bbc_housing_target_2025",
+          "evidenceSnippet": "Housing Secretary Steve Reed has admitted there will need to be a sharp surge in housebuilding to meet Labour's promise to build 1.5 million new homes."
+        },
+        {
+          "refId": "ref_lab_housing_03",
+          "sourceId": "src_nao_housing_2026",
+          "evidenceSnippet": "The NAO examines whether MHCLG's work to increase the supply of suitable land for housing development will help deliver 1.5m new homes."
+        }
+      ],
+      "citationMap": {
+        "1.5 million homes": [
+          "ref_lab_housing_01",
+          "ref_lab_housing_02",
+          "ref_lab_housing_03"
+        ],
+        "2029": [
+          "ref_lab_housing_01"
+        ],
+        "12-year low": [
+          "ref_lab_housing_01"
+        ],
+        "sharp surge": [
+          "ref_lab_housing_02"
+        ],
+        "December 2025": [
+          "ref_lab_housing_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_housing_target_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_housing_planning_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.housing"
+      ],
+      "text": "The Planning and Infrastructure Act 2025 became law on December 18, 2025, representing Labour's landmark reform to remove blockages and delays in the planning system. The Act aims to accelerate the construction of tens of thousands of new homes by allowing swifter planning decisions. The government also published a progress update in January 2026 on its 5-step plan to deliver 'a decade of renewal for social and affordable housing,' first announced in July 2025.",
+      "keywords": [
+        "Planning and Infrastructure Act",
+        "planning reform",
+        "social housing",
+        "affordable housing"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_planning_01",
+          "sourceId": "src_govuk_planning_act_2025",
+          "evidenceSnippet": "The enactment of the Planning and Infrastructure Act is an important milestone that has the potential to allow for swifter planning decisions."
+        },
+        {
+          "refId": "ref_lab_planning_02",
+          "sourceId": "src_nao_housing_2026",
+          "evidenceSnippet": "The UK government wants to remove blockages and delays in the planning system, accelerating the construction of tens of thousands of new homes."
+        }
+      ],
+      "citationMap": {
+        "December 18, 2025": [
+          "ref_lab_planning_01"
+        ],
+        "Planning and Infrastructure Act": [
+          "ref_lab_planning_01",
+          "ref_lab_planning_02"
+        ],
+        "swifter planning decisions": [
+          "ref_lab_planning_01"
+        ],
+        "tens of thousands": [
+          "ref_lab_planning_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_housing_planning_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_edu_vat_schools_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.education"
+      ],
+      "text": "Labour implemented a 20% VAT rate on private school fees from January 1, 2025, with fees paid from July 29, 2024 onwards subject to the charge. The policy also removed charitable status for private schools. The first academic year under the VAT regime concluded in August 2025. The House of Commons Library reported on the implementation in February 2026, noting the policy affects 19% of English households who use private education.",
+      "keywords": [
+        "private school VAT",
+        "20%",
+        "January 2025",
+        "charitable status",
+        "school fees"
+      ],
+      "confidence": 0.96,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_vat_01",
+          "sourceId": "src_commons_vat_schools_2026",
+          "evidenceSnippet": "Following the election the government announced that private school fees would be charged VAT at the standard 20% rate from 1 January 2025."
+        },
+        {
+          "refId": "ref_lab_vat_02",
+          "sourceId": "src_govuk_vat_schools_2024",
+          "evidenceSnippet": "From 1 January 2025, all education and boarding services provided by a private school or connected person will be subject to VAT at the standard rate of 20%."
+        }
+      ],
+      "citationMap": {
+        "January 1, 2025": [
+          "ref_lab_vat_01",
+          "ref_lab_vat_02"
+        ],
+        "20% VAT": [
+          "ref_lab_vat_01",
+          "ref_lab_vat_02"
+        ],
+        "July 29, 2024": [
+          "ref_lab_vat_01"
+        ],
+        "charitable status": [
+          "ref_lab_vat_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_edu_vat_schools_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_edu_tuition_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.education"
+      ],
+      "text": "The government announced tuition fee increases for the 2026-27 academic year on November 26, 2025. Standard full-time courses will cost £9,525 (up from £9,275), full-time accelerated courses £11,430 (up from £11,130), and part-time courses £7,140 (up from £6,955). The Prime Minister also unveiled reforms to transform further and higher education on September 30, 2025, backed by the Lifelong Learning Entitlement to ensure equal access to student finance for higher level study.",
+      "keywords": [
+        "tuition fees",
+        "£9,525",
+        "2026-27",
+        "Lifelong Learning Entitlement",
+        "student finance"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_tuition_01",
+          "sourceId": "src_govuk_tuition_fees_2026",
+          "evidenceSnippet": "£9,525 for standard full-time courses · £11,430 for full-time accelerated courses · £7,140 for part-time courses."
+        },
+        {
+          "refId": "ref_lab_tuition_02",
+          "sourceId": "src_govuk_education_reform_2025",
+          "evidenceSnippet": "Backed by the Lifelong Learning Entitlement, this will ensure equal access to student finance for higher level study in further and higher education."
+        }
+      ],
+      "citationMap": {
+        "£9,525": [
+          "ref_lab_tuition_01"
+        ],
+        "2026-27": [
+          "ref_lab_tuition_01"
+        ],
+        "November 26, 2025": [
+          "ref_lab_tuition_01"
+        ],
+        "Lifelong Learning Entitlement": [
+          "ref_lab_tuition_02"
+        ],
+        "September 30, 2025": [
+          "ref_lab_tuition_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_edu_tuition_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ref_energy_netzero_2026",
+      "party": "reform",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.net_zero",
+        "environment.energy"
+      ],
+      "text": "Reform UK's Policy #8 calls to 'Scrap Net Zero to Cut Energy Bills.' The party states that British households and businesses face among the highest energy costs in the world. Reform UK proposes to scrap net zero targets, lift the ban on new oil and gas exploration in the North Sea, and fast-track shale gas extraction. The party argues these policies would reduce energy bills and increase energy security.",
+      "keywords": [
+        "scrap net zero",
+        "energy bills",
+        "energy security",
+        "domestic production",
+        "solar panels",
+        "wind farms"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_ref_energy_01",
+          "sourceId": "src_reformuk_policies_2026",
+          "evidenceSnippet": "British households and businesses are being crushed by among the highest energy costs in the world - driven by bad ideological policy. Reform UK will prioritise energy security, expand domestic energy production, and scrap policies that drive bills higher."
+        }
+      ],
+      "citationMap": {
+        "Scrap Net Zero": [
+          "ref_ref_energy_01"
+        ],
+        "highest energy costs": [
+          "ref_ref_energy_01"
+        ],
+        "bad ideological policy": [
+          "ref_ref_energy_01"
+        ],
+        "energy security": [
+          "ref_ref_energy_01"
+        ]
+      },
+      "embeddingRef": "emb_ref_energy_netzero_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_housing_landlords_2026",
+      "party": "green",
+      "policyArea": "social",
+      "topicIds": [
+        "social.housing"
+      ],
+      "text": "The Green Party passed a motion at its October 2025 conference to 'seek the effective abolition of private landlordism,' making it official policy. The plan would put more regulation and taxes on private rentals to make it difficult for landlords to profit, while boosting council housebuilding. Measures include imposing rent controls, ending buy-to-let mortgages, giving councils the 'right to buy' rental properties at discounted prices when sold, and levying national insurance on rental income. A state-owned housing manufacturer would mass produce council housing. Green MP Carla Denyer clarified the policy 'does not actually abolish landlords' but would reduce private rental proportion over time while increasing social housing. In England, 19% of households live in privately rented properties.",
+      "keywords": [
+        "abolish landlords",
+        "rent controls",
+        "buy-to-let",
+        "council housing",
+        "private rental",
+        "Carla Denyer"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_grn_housing_01",
+          "sourceId": "src_bbc_greens_landlords_2025",
+          "evidenceSnippet": "The Green Party has committed itself to phasing out private landlords from the housing system. A motion passed at its party conference called for the party 'to seek the effective abolition of private landlordism' while backing building more council houses."
+        }
+      ],
+      "citationMap": {
+        "October 2025": [
+          "ref_grn_housing_01"
+        ],
+        "abolition of private landlordism": [
+          "ref_grn_housing_01"
+        ],
+        "rent controls": [
+          "ref_grn_housing_01"
+        ],
+        "buy-to-let mortgages": [
+          "ref_grn_housing_01"
+        ],
+        "19%": [
+          "ref_grn_housing_01"
+        ]
+      },
+      "embeddingRef": "emb_grn_housing_landlords_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_climate_netzero_2026",
+      "party": "libdem",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.net_zero",
+        "environment.energy"
+      ],
+      "text": "The Liberal Democrats' Autumn 2025 policy paper 'For People, For Planet' sets out comprehensive climate commitments including achieving 95% decarbonisation of power by 2030. The party proposes investing in renewable energy to reduce fossil fuel dependence, banning onshore fossil fuel production, and supporting a just transition for North Sea oil and gas workers. The Lib Dems would expand grid capacity, support small modular nuclear reactors if cost-effective, and reform air passenger duty to target frequent flyers while limiting airport expansion. The policy emphasizes three themes: putting people first with equitable measures, tackling climate and nature emergencies equally, and leading on the world stage through international cooperation.",
+      "keywords": [
+        "95% decarbonisation",
+        "2030",
+        "renewable energy",
+        "North Sea transition",
+        "nuclear reactors",
+        "air passenger duty"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_ld_climate_01",
+          "sourceId": "src_libdems_climate_2025",
+          "evidenceSnippet": "Achieve 95 per cent decarbonisation of power by 2030, and support further growth to enable electricity to replace fossil fuel use in other sectors."
+        }
+      ],
+      "citationMap": {
+        "95%": [
+          "ref_ld_climate_01"
+        ],
+        "2030": [
+          "ref_ld_climate_01"
+        ],
+        "For People, For Planet": [
+          "ref_ld_climate_01"
+        ],
+        "Autumn 2025": [
+          "ref_ld_climate_01"
+        ]
+      },
+      "embeddingRef": "emb_ld_climate_netzero_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_energy_homes_2026",
+      "party": "libdem",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.energy"
+      ],
+      "text": "Liberal Democrat climate policy includes home insulation upgrades, widespread heat pump deployment, and banning new gas boiler sales by 2035. The party proposes introducing zero-carbon and climate-resilience standards for new builds, with all buildings required to meet minimum energy performance standards within 15 years. The Lib Dems would invest £1 billion to bury cables in sensitive areas and require electricity suppliers to make Community Benefit commitments to support local communities affected by energy infrastructure. The policy aims to protect people from future energy shocks by reducing dependence on fossil fuels.",
+      "keywords": [
+        "home insulation",
+        "heat pumps",
+        "gas boilers",
+        "2035 ban",
+        "energy performance",
+        "Community Benefit"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_ld_homes_01",
+          "sourceId": "src_libdems_climate_2025",
+          "evidenceSnippet": "Support major home insulation upgrades, the widespread deployment of heat pumps and similar technologies, and ban new gas boiler sales by 2035. Introduce zero-carbon and climate-resilience standards for new builds; ensure that all buildings meet a minimum energy performance standard within 15 years."
+        }
+      ],
+      "citationMap": {
+        "heat pumps": [
+          "ref_ld_homes_01"
+        ],
+        "2035": [
+          "ref_ld_homes_01"
+        ],
+        "15 years": [
+          "ref_ld_homes_01"
+        ],
+        "zero-carbon standards": [
+          "ref_ld_homes_01"
+        ]
+      },
+      "embeddingRef": "emb_ld_energy_homes_2026",
+      "updatedAt": "2026-02-18T12:00:00Z",
+      "createdAt": "2026-02-18T12:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_crime_sentencing_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.crime"
+      ],
+      "text": "The Sentencing Act 2026 received Royal Assent on January 22, 2026, introducing reforms to keep dangerous criminals locked up and end the prison crisis. The Act establishes a new 'earned progression model' where prisoners who behave badly spend longer behind bars, ending automatic release. It strengthens community punishments with new powers for judges to bar criminals from pubs, concerts, and sports matches, introduces 'restriction zones' to protect victims, and creates a judicial finding of domestic abuse in sentencing. The probation budget will increase by up to £700 million over three years. ",
+      "keywords": [
+        "Sentencing Act",
+        "earned progression",
+        "community punishment",
+        "restriction zones",
+        "probation",
+        "Jake Richards"
+      ],
+      "confidence": 0.96,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_sentencing_01",
+          "sourceId": "src_govuk_sentencing_act_2026",
+          "evidenceSnippet": "The Sentencing Act, which has now received Royal Assent, will grip the prison crisis on the brink of collapse which this government inherited. It will make sure future governments always have the prison places needed to keep people safe."
+        }
+      ],
+      "citationMap": {
+        "January 22, 2026": [
+          "ref_lab_sentencing_01"
+        ],
+        "earned progression model": [
+          "ref_lab_sentencing_01"
+        ],
+        "£700 million": [
+          "ref_lab_sentencing_01"
+        ],
+        "bursting at the seams": [
+          "ref_lab_sentencing_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_crime_sentencing_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_crime_police_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.crime"
+      ],
+      "text": "Police officer numbers in England and Wales fell to 145,550 full-time equivalent (FTE) as of September 30, 2025, down 2,195 FTE (1.5%) from the peak of 147,745 in March 2024. UK-wide, there were 169,348 police officers as of March 2025, an increase of 10,000 from the previous year. The decline follows the Conservative government's recruitment drive that ended in 2024.",
+      "keywords": [
+        "police numbers",
+        "145,550",
+        "FTE",
+        "recruitment",
+        "England and Wales"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_police_01",
+          "sourceId": "src_govuk_police_workforce_2025",
+          "evidenceSnippet": "Since the all-time peak of 147,745 FTE in March 2024, officer numbers have fallen by 2,195 FTE (1.5%) to 145,550 FTE as at 30 September 2025."
+        },
+        {
+          "refId": "ref_lab_police_02",
+          "sourceId": "src_commons_police_strength_2026",
+          "evidenceSnippet": "As of 31 March 2025, there were 169,348 police officers operating in the United Kingdom. This was an increase of 10,000 from the previous year."
+        }
+      ],
+      "citationMap": {
+        "145,550": [
+          "ref_lab_police_01"
+        ],
+        "September 30, 2025": [
+          "ref_lab_police_01"
+        ],
+        "147,745": [
+          "ref_lab_police_01"
+        ],
+        "169,348": [
+          "ref_lab_police_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_crime_police_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_defense_spending_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.defense"
+      ],
+      "text": "Prime Minister Keir Starmer stated on February 16, 2026 that Britain 'needs to go faster' on defense spending, considering bringing forward the 3% of GDP target by five years. Defense spending was 2.4% of GDP in 2025 (NATO estimates 2.3% in 2024) and is scheduled to rise to 3.5% by 2035 in line with NATO targets. The government spent over £400 million this financial year on hypersonic and long-range weapons, including joint projects with France and Germany. ",
+      "keywords": [
+        "defense spending",
+        "3% GDP",
+        "2.4%",
+        "NATO",
+        "£400 million",
+        "Keir Starmer"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_defense_01",
+          "sourceId": "src_guardian_defence_spending_2026",
+          "evidenceSnippet": "Defence spending is forecast to have amounted to 2.4% of GDP in 2025 and is scheduled to rise to 3.5% by 2035 in line with Nato targets."
+        },
+        {
+          "refId": "ref_lab_defense_02",
+          "sourceId": "src_reuters_defence_spending_2026",
+          "evidenceSnippet": "Latest NATO estimates show that Britain spent 2.3% of GDP on defence in 2024."
+        }
+      ],
+      "citationMap": {
+        "February 16, 2026": [
+          "ref_lab_defense_01"
+        ],
+        "2.4%": [
+          "ref_lab_defense_01"
+        ],
+        "3.5% by 2035": [
+          "ref_lab_defense_01"
+        ],
+        "2.3%": [
+          "ref_lab_defense_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_defense_spending_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_defense_review_2025",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.defense"
+      ],
+      "text": "Labour published the Strategic Defence Review 2025 on July 8, 2025, titled 'Making Britain Safer: secure at home, Strong Abroad.' The review establishes 'NATO First' as the defense policy, moving to warfighting readiness with a more lethal 'integrated force.' Key commitments include ending the hollowing out of armed forces, leading in NATO with strengthened nuclear capabilities, driving innovation at wartime pace, and creating a 'defence dividend' through jobs and economic growth. The Armed Forces Bill 2026, announced January 15, 2026, renews the Armed Forces Act 2006 with provisions for the Armed Forces Covenant, Defence Housing, and Reserve Forces.",
+      "keywords": [
+        "Strategic Defence Review",
+        "NATO First",
+        "warfighting readiness",
+        "integrated force",
+        "Armed Forces Bill"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_sdr_01",
+          "sourceId": "src_govuk_defence_review_2025",
+          "evidenceSnippet": "We are in a new era of threat, which demands a new era for UK Defence. This Review sets out a vision to make Britain safer, secure at home and strong abroad."
+        },
+        {
+          "refId": "ref_lab_sdr_02",
+          "sourceId": "src_govuk_armed_forces_bill_2026",
+          "evidenceSnippet": "A Bill to renew the Armed Forces Act 2006, including provisions for the Armed Forces Covenant, Defence Housing, Reserve Forces, and the disciplinary system."
+        }
+      ],
+      "citationMap": {
+        "July 8, 2025": [
+          "ref_lab_sdr_01"
+        ],
+        "NATO First": [
+          "ref_lab_sdr_01"
+        ],
+        "January 15, 2026": [
+          "ref_lab_sdr_02"
+        ],
+        "Armed Forces Bill": [
+          "ref_lab_sdr_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_defense_review_2025",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_const_votes16_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "The Representation of the People Bill was introduced in Parliament on February 12, 2026, to lower the voting age from 18 to 16 for all reserved elections (UK Parliament, local elections in England, police and crime commissioner elections). The government wants 16 and 17-year-olds to vote at the next general election. There are approximately 1.3 million 16-17 year olds in England and 48,000 in Northern Ireland. Scotland and Wales already have votes at 16 for devolved elections.",
+      "keywords": [
+        "votes at 16",
+        "Representation of the People Bill",
+        "voting age",
+        "1.3 million",
+        "Electoral Commission"
+      ],
+      "confidence": 0.96,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_votes16_01",
+          "sourceId": "src_bbc_votes_16_2026",
+          "evidenceSnippet": "The government wants 16 and 17-year-olds to be able to vote at the next general election."
+        },
+        {
+          "refId": "ref_lab_votes16_02",
+          "sourceId": "src_commons_voting_age_2026",
+          "evidenceSnippet": "The Representation of the People Bill 2024-26 was introduced in the House of Commons on 12 February 2026. Part 1 of the bill makes the necessary changes to lower the voting age for reserved elections to 16."
+        },
+        {
+          "refId": "ref_lab_votes16_03",
+          "sourceId": "src_govuk_votes_16_2026",
+          "evidenceSnippet": "Alongside the legislative measures in the Representation of the People Bill to extend the voting age, empowering and equipping young people with the knowledge..."
+        }
+      ],
+      "citationMap": {
+        "February 12, 2026": [
+          "ref_lab_votes16_02"
+        ],
+        "1.3 million": [
+          "ref_lab_votes16_02"
+        ],
+        "next general election": [
+          "ref_lab_votes16_01"
+        ],
+        "Electoral Commission": [
+          "ref_lab_votes16_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_const_votes16_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_const_lords_2025",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "The House of Lords (Hereditary Peers) Bill passed with amendments on September 29, 2025, to exclude hereditary peers and abolish by-elections for hereditary peerages. Labour remains committed to eventually replacing the House of Lords with an alternative second chamber that is 'more representative of the U.K.' The party seeks constitutional reform to enhance democratic accountability.",
+      "keywords": [
+        "House of Lords",
+        "hereditary peers",
+        "second chamber",
+        "constitutional reform"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_lords_01",
+          "sourceId": "src_lords_library_hereditary_2025",
+          "evidenceSnippet": "The amendments covered the exclusion of hereditary peers and the abolition of by-elections, unsalaried ministers, the rights of life peers..."
+        }
+      ],
+      "citationMap": {
+        "September 29, 2025": [
+          "ref_lab_lords_01"
+        ],
+        "hereditary peers": [
+          "ref_lab_lords_01"
+        ],
+        "abolish by-elections": [
+          "ref_lab_lords_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_const_lords_2025",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_foreign_eu_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.foreign_policy"
+      ],
+      "text": "Labour is pursuing an 'EU reset' strategy to build closer ties with the European Union since winning the 2024 election. Chancellor Rachel Reeves stated on February 11, 2026 that a closer EU relationship is the 'biggest prize' for UK economic growth. The government aims to reduce barriers to trade by reducing border checks on goods and negotiating a UK-EU security pact. A review of the Trade and Cooperation Agreement is scheduled for 2026, which could coincide with further steps in the reset. The government shelved a £110 million frictionless post-Brexit trade border project on February 17, 2026 after spending the funds on a Deloitte contract.",
+      "keywords": [
+        "EU reset",
+        "Rachel Reeves",
+        "Trade and Cooperation Agreement",
+        "border checks",
+        "security pact"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_eu_01",
+          "sourceId": "src_commons_uk_eu_reset_2025",
+          "evidenceSnippet": "The Labour government hopes to reduce barriers to trade, such as by reducing border checks on goods, and to agree a UK–EU security pact."
+        },
+        {
+          "refId": "ref_lab_eu_02",
+          "sourceId": "src_guardian_eu_ties_2026",
+          "evidenceSnippet": "Rachel Reeves has insisted Labour can win the political argument for a closer relationship with the EU, calling it the 'biggest prize' for UK economic growth."
+        }
+      ],
+      "citationMap": {
+        "EU reset": [
+          "ref_lab_eu_01"
+        ],
+        "biggest prize": [
+          "ref_lab_eu_02"
+        ],
+        "February 11, 2026": [
+          "ref_lab_eu_02"
+        ],
+        "security pact": [
+          "ref_lab_eu_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_foreign_eu_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_foreign_trade_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.foreign_policy"
+      ],
+      "text": "The UK-India Free Trade Agreement was signed in July 2025 and laid before Parliament in January 2026. The agreement is expected to be implemented in April 2026 pending UK Parliament approval. The government states the deal will boost UK GDP by £3.8 billion annually and support 1 million jobs. Labour's foreign policy includes a 'UK-EU reset' to improve relations with the European Union while maintaining the UK's position outside the single market and customs union.",
+      "keywords": [
+        "UK-India FTA",
+        "July 2025",
+        "April 2026",
+        "National Security Strategy",
+        "bilateral trade"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_trade_01",
+          "sourceId": "src_commons_uk_india_fta_2026",
+          "evidenceSnippet": "The UK and India signed a free trade agreement in July 2025. It is not yet in force. The agreement was laid before Parliament in January 2026."
+        },
+        {
+          "refId": "ref_lab_trade_02",
+          "sourceId": "src_govuk_national_security_2025",
+          "evidenceSnippet": "We will deny visas to those who seek to travel to the UK to spread discord in our communities, and harden our response to those abusing..."
+        }
+      ],
+      "citationMap": {
+        "July 2025": [
+          "ref_lab_trade_01"
+        ],
+        "April 2026": [
+          "ref_lab_trade_01"
+        ],
+        "August 29, 2025": [
+          "ref_lab_trade_02"
+        ],
+        "National Security Strategy": [
+          "ref_lab_trade_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_foreign_trade_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_con_const_votes16_2026",
+      "party": "conservative",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "The Conservative Party opposes lowering the voting age to 16, along with the Democratic Unionist Party (DUP). The party voted against the Representation of the People Bill introduced in Parliament on February 12, 2026.",
+      "keywords": [
+        "Conservative",
+        "Kemi Badenoch",
+        "votes at 16 opposition",
+        "one-nation Tories",
+        "rightward shift"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_con_votes16_01",
+          "sourceId": "src_commons_voting_age_2026",
+          "evidenceSnippet": "The Conservative Party and the Democratic Unionist Party (DUP) oppose lowering the voting age to 16."
+        }
+      ],
+      "citationMap": {
+        "February 12, 2026": [
+          "ref_con_votes16_01"
+        ],
+        "Conservative Party opposes": [
+          "ref_con_votes16_01"
+        ]
+      },
+      "embeddingRef": "emb_con_const_votes16_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ref_const_votes16_2026",
+      "party": "reform",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "Reform UK leader Nigel Farage stated he is not in favour of lowering the voting age to 16. The party's focus remains on sovereignty and immigration issues, with Policy #5 stating 'Laws affecting Britain will be made in Britain' and emphasizing that 'no foreign court, treaty, or institution overrides the will of the British people or the authority of Parliament.' Reform UK opposes constitutional changes that would expand the electorate to younger voters.",
+      "keywords": [
+        "Reform UK",
+        "Nigel Farage",
+        "votes at 16 opposition",
+        "sovereignty",
+        "British people"
+      ],
+      "confidence": 0.9,
+      "sourceRefs": [
+        {
+          "refId": "ref_ref_votes16_01",
+          "sourceId": "src_commons_voting_age_2026",
+          "evidenceSnippet": "In response to the policy paper Nigel Farage said he was not in favour."
+        }
+      ],
+      "citationMap": {
+        "Nigel Farage": [
+          "ref_ref_votes16_01"
+        ],
+        "not in favour": [
+          "ref_ref_votes16_01"
+        ]
+      },
+      "embeddingRef": "emb_ref_const_votes16_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_const_votes16_2026",
+      "party": "libdem",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "The Liberal Democrats support lowering the voting age to 16, joining Labour and the Green Party in backing the Representation of the People Bill. The party has historically championed electoral reform and democratic participation.",
+      "keywords": [
+        "Liberal Democrats",
+        "votes at 16 support",
+        "electoral reform",
+        "proportional representation"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_ld_votes16_01",
+          "sourceId": "src_commons_voting_age_2026",
+          "evidenceSnippet": "Most other parties in the House of Commons support lowering the voting age."
+        }
+      ],
+      "citationMap": {
+        "support lowering": [
+          "ref_ld_votes16_01"
+        ],
+        "House of Commons": [
+          "ref_ld_votes16_01"
+        ]
+      },
+      "embeddingRef": "emb_ld_const_votes16_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_const_votes16_2026",
+      "party": "green",
+      "policyArea": "social",
+      "topicIds": [
+        "social.constitutional"
+      ],
+      "text": "The Green Party supports lowering the voting age to 16 as part of broader electoral and constitutional reform. The party advocates for proportional representation, a written constitution, and expanding democratic participation. The Greens view votes at 16 as a 'once in a generation opportunity to secure the future health of British democracy,' particularly relevant to climate and environmental policies that will affect younger generations.",
+      "keywords": [
+        "Green Party",
+        "votes at 16 support",
+        "proportional representation",
+        "written constitution",
+        "84,000 members"
+      ],
+      "confidence": 0.9,
+      "sourceRefs": [
+        {
+          "refId": "ref_grn_votes16_01",
+          "sourceId": "src_commons_voting_age_2026",
+          "evidenceSnippet": "Most other parties in the House of Commons support lowering the voting age."
+        }
+      ],
+      "citationMap": {
+        "support lowering": [
+          "ref_grn_votes16_01"
+        ]
+      },
+      "embeddingRef": "emb_grn_const_votes16_2026",
+      "updatedAt": "2026-02-18T14:00:00Z",
+      "createdAt": "2026-02-18T14:00:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_transport_rail_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.transport"
+      ],
+      "text": "The Railways Bill was introduced in Parliament on November 5, 2025, enabling the creation of publicly owned Great British Railways (GBR). GBR will be the single 'directing mind' for the railways, bringing track and train together under one brand. Expected to be operational around 12 months after Royal Assent, GBR will end years of fragmentation and deliver simpler fares and ticketing. The rolling nationalization program has transferred South Western Railway (May 25, 2025), c2c (July 20, 2025), Greater Anglia (October 12, 2025), and West Midlands Trains (February 1, 2026) into public ownership. Govia Thameslink Railway will transfer on May 31, 2026, with all transfers expected to complete by end of 2027. The government projects savings of up to £150 million.",
+      "keywords": [
+        "Great British Railways",
+        "rail nationalization",
+        "Railways Bill",
+        "GBR",
+        "£150 million",
+        "public ownership"
+      ],
+      "confidence": 0.96,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_rail_01",
+          "sourceId": "src_govuk_gbr_2025",
+          "evidenceSnippet": "On 5 November 2025, the Railways Bill was introduced before Parliament. This landmark legislation will enable the creation of publicly owned Great British Railways (GBR)."
+        },
+        {
+          "refId": "ref_lab_rail_02",
+          "sourceId": "src_business_travel_rail_2025",
+          "evidenceSnippet": "The UK government is advancing rail nationalisation with the creation of Great British Railways, which is set to be introduced in early 2026, bringing savings of up to £150m."
+        }
+      ],
+      "citationMap": {
+        "November 5, 2025": [
+          "ref_lab_rail_01"
+        ],
+        "Railways Bill": [
+          "ref_lab_rail_01"
+        ],
+        "£150 million": [
+          "ref_lab_rail_02"
+        ],
+        "May 31, 2026": [
+          "ref_lab_rail_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_transport_rail_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_transport_hs2_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.transport"
+      ],
+      "text": "HS2 construction made progress in 2025, with improved productivity delivering all six construction milestones on time. All twin-bore tunnelling has been completed on the 46-mile opening section from Old Oak Common to Birmingham. The government's July 2025 report to Parliament provided a 'candid assessment of the project's past' while focusing on delivery of Phase 1 (London to Birmingham). Labour continues the project despite the Conservative government's cancellation of northern sections in 2023. The project remains focused on delivering the opening section to connect London and Birmingham.",
+      "keywords": [
+        "HS2",
+        "twin-bore tunnelling",
+        "Old Oak Common",
+        "Birmingham",
+        "Phase 1",
+        "construction milestones"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_hs2_01",
+          "sourceId": "src_hs2_update_2026",
+          "evidenceSnippet": "Improved productivity delivered results in 2025, with all six construction milestones met on time. All twin-bore tunnelling on the 46-mile opening section (Old Oak Common to Birmingham) completed."
+        },
+        {
+          "refId": "ref_lab_hs2_02",
+          "sourceId": "src_govuk_hs2_report_2025",
+          "evidenceSnippet": "Review of High Speed Two (HS2) including programme governance, delivery update, benefits, community impacts, land and property."
+        }
+      ],
+      "citationMap": {
+        "2025": [
+          "ref_lab_hs2_01"
+        ],
+        "six construction milestones": [
+          "ref_lab_hs2_01"
+        ],
+        "46-mile": [
+          "ref_lab_hs2_01"
+        ],
+        "July 2025": [
+          "ref_lab_hs2_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_transport_hs2_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_welfare_uc_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.welfare"
+      ],
+      "text": "Universal Credit legislation laid in Parliament on February 9, 2026, introduces reforms taking effect in April 2026. The reforms introduce a lower health element rate of £217.26 per month for new claimants with Limited Capability for Work and Work-Related Activity (LCWRA), compared to the higher rate of £429.80. Those with the most severe, lifelong conditions, those nearing end of life, and all existing claimants continue receiving the higher rate. The standard rate of Universal Credit increases above inflation, worth around £295 extra in 2026 (rising to £760 by 2030) for a single person aged 25 or over. The government is investing over £3.5 billion in employment support by end of decade, with 1,000 Pathways to Work advisers offering personalized help. Work and Pensions Secretary Pat McFadden stated the reforms 'put more money in the pockets of working people on Universal Credit.' The reforms save £950 million by 2030/31.",
+      "keywords": [
+        "Universal Credit",
+        "LCWRA",
+        "£217.26",
+        "£429.80",
+        "£3.5 billion",
+        "Pat McFadden",
+        "£950 million"
+      ],
+      "confidence": 0.96,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_uc_01",
+          "sourceId": "src_govuk_welfare_reform_2026",
+          "evidenceSnippet": "The reforms – coming into force in April – will tackle these perverse incentives by introducing a lower Universal Credit health element rate of £217.26 per month for new claimants, compared to the higher rate of £429.80."
+        },
+        {
+          "refId": "ref_lab_uc_02",
+          "sourceId": "src_commons_uc_changes_2025",
+          "evidenceSnippet": "From April 2026 the basic amount of Universal Credit will increase above inflation annually, but health-related additions will be reduced for most new claimants."
+        },
+        {
+          "refId": "ref_lab_uc_03",
+          "sourceId": "src_govuk_benefit_rates_2026",
+          "evidenceSnippet": "Standard rate: 118.75 (2025/26), 123.25 (2026/27). Universal Credit (monthly rates)."
+        }
+      ],
+      "citationMap": {
+        "February 9, 2026": [
+          "ref_lab_uc_01"
+        ],
+        "£217.26": [
+          "ref_lab_uc_01"
+        ],
+        "£429.80": [
+          "ref_lab_uc_01"
+        ],
+        "£3.5 billion": [
+          "ref_lab_uc_01"
+        ],
+        "£950 million": [
+          "ref_lab_uc_01"
+        ]
+      },
+      "embeddingRef": "emb_lab_welfare_uc_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_welfare_pension_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.welfare"
+      ],
+      "text": "Labour maintains the state pension triple lock, with pensions rising by 4.8% from April 2026. The triple lock guarantees the state pension increases by the highest of inflation, average earnings growth, or 2.5%. This provides up to £470 additional per year for pensioners.",
+      "keywords": [
+        "triple lock",
+        "4.8%",
+        "state pension",
+        "£470",
+        "April 2026",
+        "Kemi Badenoch"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_pension_01",
+          "sourceId": "src_bbc_triple_lock_2025",
+          "evidenceSnippet": "In July 2025, the government's official forecaster said the cost of the triple lock guarantee was set to be three times higher by the end of the decade."
+        },
+        {
+          "refId": "ref_lab_pension_02",
+          "sourceId": "src_govuk_pension_boost_2025",
+          "evidenceSnippet": "Millions of pensioners to receive up to an additional £470 in their State Pension this year. Triple Lock means those receiving the State Pension will benefit."
+        }
+      ],
+      "citationMap": {
+        "4.8%": [
+          "ref_lab_pension_01"
+        ],
+        "£470": [
+          "ref_lab_pension_02"
+        ],
+        "July 2025": [
+          "ref_lab_pension_01"
+        ],
+        "triple lock": [
+          "ref_lab_pension_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_welfare_pension_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_equality_lgbtq_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.equality"
+      ],
+      "text": "The UK Government tabled an amendment to the Crime and Policing Bill on February 17, 2026, making hate crimes against LGBTQ+ people aggravated offences under the law. This equalizes treatment with race and religion hate crimes, which currently have higher maximum penalties than anti-LGBTQ+ hate crimes.",
+      "keywords": [
+        "LGBTQ+ hate crime",
+        "aggravated offence",
+        "Crime and Policing Bill",
+        "Stonewall",
+        "February 17, 2026"
+      ],
+      "confidence": 0.95,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_lgbtq_01",
+          "sourceId": "src_yahoo_lgbtq_hate_crime_2026",
+          "evidenceSnippet": "The UK Government has tabled an amendment to the Crime and Policing Bill that would make hate crimes against LGBTQ+ people aggravated offences under the law."
+        },
+        {
+          "refId": "ref_lab_lgbtq_02",
+          "sourceId": "src_stonewall_hate_crime_2026",
+          "evidenceSnippet": "Right now, although anti-LGBTQ+ hate crime is recognised in law, hate crimes based on race and/or religion can have higher maximum penalties than anti-LGBTQ+ hate crimes."
+        }
+      ],
+      "citationMap": {
+        "February 17, 2026": [
+          "ref_lab_lgbtq_01"
+        ],
+        "Crime and Policing Bill": [
+          "ref_lab_lgbtq_01"
+        ],
+        "aggravated offences": [
+          "ref_lab_lgbtq_01"
+        ],
+        "higher maximum penalties": [
+          "ref_lab_lgbtq_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_equality_lgbtq_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_lab_equality_gender_2026",
+      "party": "labour",
+      "policyArea": "social",
+      "topicIds": [
+        "social.equality"
+      ],
+      "text": "The government published updated gender guidance for schools and colleges in England on February 12, 2026, included in 'Keeping Children Safe in Education (KCSIE)'. The new advice updates how schools should respond to students questioning their birth gender, stating that the 'vast majority' of parents should be involved if children question their gender. The guidance applies to England only and represents the government's approach to balancing safeguarding concerns with supporting students exploring their gender identity. This follows the UK Supreme Court's April 16, 2025 ruling that 'woman', 'man', and 'sex' in the Equality Act 2010 refer to biological sex at birth.",
+      "keywords": [
+        "gender guidance",
+        "schools",
+        "KCSIE",
+        "parental involvement",
+        "England",
+        "February 12, 2026"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_lab_gender_01",
+          "sourceId": "src_guardian_gender_guidance_2026",
+          "evidenceSnippet": "Advice on how to respond to students questioning their birth gender has been updated. The 'vast majority' of parents should be involved if children question gender."
+        },
+        {
+          "refId": "ref_lab_gender_02",
+          "sourceId": "src_govuk_gender_guidance_2026",
+          "evidenceSnippet": "Including guidance on children who are questioning their gender in 'Keeping children safe in education (KCSIE)'. Published 12 February 2026. Applies to England."
+        }
+      ],
+      "citationMap": {
+        "February 12, 2026": [
+          "ref_lab_gender_02"
+        ],
+        "KCSIE": [
+          "ref_lab_gender_02"
+        ],
+        "vast majority": [
+          "ref_lab_gender_01"
+        ],
+        "England": [
+          "ref_lab_gender_02"
+        ]
+      },
+      "embeddingRef": "emb_lab_equality_gender_2026",
+      "updatedAt": "2026-02-18T14:30:00Z",
+      "createdAt": "2026-02-18T14:30:00Z"
+    },
+    {
+      "chunkId": "chunk_con_immigration_borders_2026",
+      "party": "conservative",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.border_security",
+        "immigration.enforcement"
+      ],
+      "text": "The Conservative Party announced the BORDERS plan to control illegal immigration. The plan includes withdrawing from the European Convention on Human Rights (ECHR), banning asylum claims from people who enter the UK illegally, and removing 150,000 people per year. The party would deport all foreign criminals.",
+      "keywords": [
+        "BORDERS",
+        "ECHR",
+        "asylum",
+        "deportation"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_con_borders_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_con_borders_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_immigration_borders_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_econ_golden_rule_2026",
+      "party": "conservative",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.public_spending"
+      ],
+      "text": "The Conservative Party announced a 'Golden Rule' for fiscal policy. Under this rule, half of any savings would go to deficit reduction and half to growth and tax cuts. The policy was announced by shadow chancellor Sir Mel Stride at the October 2025 party conference.",
+      "keywords": [
+        "Golden Rule",
+        "fiscal policy",
+        "deficit"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_golden_rule_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_golden_rule_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_econ_golden_rule_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_tax_stamp_duty_2026",
+      "party": "conservative",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.taxation.income_tax",
+        "social.housing"
+      ],
+      "text": "The Conservative Party would abolish stamp duty entirely on primary residences. The party estimates this would cost the Treasury £9bn per year after 2029. The policy was announced by party leader Kemi Badenoch at the October 2025 conference.",
+      "keywords": [
+        "stamp duty",
+        "housing"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_golden_rule_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_golden_rule_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_tax_stamp_duty_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_health_doctor_strike_2026",
+      "party": "conservative",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.workforce"
+      ],
+      "text": "The Conservative Party would ban doctors from going on strike. If the party wins the next general election, it plans to change the law so that doctors would be treated the same as police officers, who cannot strike. Party leader Kemi Badenoch announced this at the October 2025 conference.",
+      "keywords": [
+        "doctors",
+        "strike",
+        "NHS"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bmj_doctor_strike_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bmj_doctor_strike_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_health_doctor_strike_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_spending_cuts_2026",
+      "party": "conservative",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.public_spending",
+        "social.welfare"
+      ],
+      "text": "The Conservative Party plans to cut government spending by £47bn per year from 2029/30 onwards. The savings would come from: £23bn through cuts to the welfare bill, £8bn by reducing the Civil Service by 132,000 to 2016 staffing levels, £6.9bn by reducing overseas aid budget to 0.1% of national income, £3.5bn by ending use of hotels for asylum seekers, £4bn by reserving benefits for UK nationals, and £1.6bn by scrapping environmental policies including heat pump and electric vehicle subsidies.",
+      "keywords": [
+        "spending cuts",
+        "welfare",
+        "civil service"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_housing_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_housing_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_spending_cuts_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_housing_first_job_2026",
+      "party": "conservative",
+      "policyArea": "social",
+      "topicIds": [
+        "social.housing",
+        "economy.taxation.income_tax"
+      ],
+      "text": "The Conservative Party would give young people a £5,000 tax rebate in their first job to help them buy their first home. Under the 'First Job Bonus' policy, the first £5,000 of National Insurance paid in a person's first job would be redirected into a nominated savings account. Couples could save a combined £10,000. The policy is restricted to British nationals. People can draw down the pot after five years with no restrictions on spending. The policy would cost £2.8bn per year.",
+      "keywords": [
+        "housing",
+        "young people",
+        "tax rebate"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_housing_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_housing_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_housing_first_job_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_welfare_cuts_2026",
+      "party": "conservative",
+      "policyArea": "social",
+      "topicIds": [
+        "social.welfare"
+      ],
+      "text": "The Conservative Party plans to cut £23bn from the welfare bill. The party would reduce payments to those with mental health conditions including depression, anxiety, and ADHD. Other measures include reviewing exemptions for the household benefit cap, limiting VAT subsidy for Motability vehicle leasing, and changing obligations for job-seekers. The party would reserve benefits for UK nationals, saving £4bn.",
+      "keywords": [
+        "welfare cuts",
+        "mental health",
+        "benefits"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_housing_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_housing_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_welfare_cuts_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_business_rates_2026",
+      "party": "conservative",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.employment"
+      ],
+      "text": "The Conservative Party would abolish business rates for high street shops. Retail, hospitality and leisure firms in England would be exempted from business rates tax up to an annual limit of £110,000 per year. This would expand existing relief from 40% to 100%. The policy would cost £4bn per year by 2029.",
+      "keywords": [
+        "business rates",
+        "high street",
+        "retail"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_housing_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_housing_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_business_rates_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_con_foreign_aid_2026",
+      "party": "conservative",
+      "policyArea": "social",
+      "topicIds": [
+        "social.foreign_policy"
+      ],
+      "text": "The Conservative Party would reduce the overseas aid budget to 0.1% of national income, down from 0.5% currently. This would save £6.9bn per year. The policy was announced as part of the party's £47bn savings plan at the October 2025 conference.",
+      "keywords": [
+        "foreign aid",
+        "overseas aid"
+      ],
+      "confidence": 0.93,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_con_housing_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_con_housing_2025": []
+      },
+      "embeddingRef": "emb_chunk_con_foreign_aid_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_immigration_ilr_2026",
+      "party": "reform",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.net_migration"
+      ],
+      "text": "Reform UK would abolish Indefinite Leave to Remain (ILR) entirely. Anyone who currently has ILR would have it rescinded and would need to reapply for a visa. New visa requirements for non-UK citizens would include high salary thresholds (approximately £60,000), no access to NHS services, no access to benefits, and advanced English language requirement. People must wait at least seven years before applying for citizenship (up from six years), must prove fluent English, and must give up citizenship of any other country. The policy would not apply to EU citizens with settled status.",
+      "keywords": [
+        "indefinite leave to remain",
+        "ILR",
+        "visa",
+        "immigration"
+      ],
+      "confidence": 0.9,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_guardian_ref_ilr_2025",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_guardian_ref_ilr_2025": []
+      },
+      "embeddingRef": "emb_chunk_ref_immigration_ilr_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_health_private_insurance_2026",
+      "party": "reform",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.nhs_funding"
+      ],
+      "text": "Reform UK pledged to offer 20% tax relief on all private healthcare policies. The party included this in its 2024 general election manifesto, claiming it would improve the general standard of care by reducing demands on the NHS. The UK private healthcare market is worth approximately £8.6bn. Tax relief would be applied equally to company and individual private healthcare plans. The government estimates the policy would cost £1.7bn.",
+      "keywords": [
+        "private healthcare",
+        "tax relief",
+        "NHS"
+      ],
+      "confidence": 0.92,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_guardian_ref_healthcare_2026",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_guardian_ref_healthcare_2026": []
+      },
+      "embeddingRef": "emb_chunk_ref_health_private_insurance_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_welfare_two_child_2026",
+      "party": "reform",
+      "policyArea": "social",
+      "topicIds": [
+        "social.welfare"
+      ],
+      "text": "Reform UK would reintroduce the two-child benefit cap in full. The policy, introduced under the Conservatives in 2017, means parents can only claim universal credit or tax credits for their first two children. Labour committed to scrapping the cap from April 2026 at an estimated cost of £3bn per year by 2029-30. Reform UK Treasury spokesman Robert Jenrick announced the policy would be restored in full in a speech on February 18, 2026.",
+      "keywords": [
+        "two-child benefit cap",
+        "welfare",
+        "benefits"
+      ],
+      "confidence": 0.94,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_ref_welfare_2026",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_ref_welfare_2026": []
+      },
+      "embeddingRef": "emb_chunk_ref_welfare_two_child_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_welfare_additional_2026",
+      "party": "reform",
+      "policyArea": "social",
+      "topicIds": [
+        "social.welfare"
+      ],
+      "text": "Reform UK announced additional welfare policies on February 18, 2026. The party would end abuse of the Motability scheme which supports disabled people to lease cars. Mental health welfare payments would require a clinical diagnosis. The party would mandate in-person assessments for any sickness or disability benefit to be received. Only British nationals would be able to claim benefits.",
+      "keywords": [
+        "welfare",
+        "Motability",
+        "mental health",
+        "disability benefits"
+      ],
+      "confidence": 0.91,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_ref_welfare_2026",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_ref_welfare_2026": []
+      },
+      "embeddingRef": "emb_chunk_ref_welfare_additional_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_energy_north_sea_2026",
+      "party": "reform",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.energy"
+      ],
+      "text": "Reform UK would make full use of North Sea oil. The policy was announced by Treasury spokesman Robert Jenrick in a speech on February 18, 2026.",
+      "keywords": [
+        "North Sea oil",
+        "energy"
+      ],
+      "confidence": 0.89,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_ref_welfare_2026",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_ref_welfare_2026": []
+      },
+      "embeddingRef": "emb_chunk_ref_energy_north_sea_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_ref_transport_heathrow_2026",
+      "party": "reform",
+      "policyArea": "social",
+      "topicIds": [
+        "social.transport"
+      ],
+      "text": "Reform UK would back Heathrow Airport expansion. The party would use emergency legislation to get the project going if necessary. The policy was announced by Treasury spokesman Robert Jenrick on February 18, 2026.",
+      "keywords": [
+        "Heathrow",
+        "airport",
+        "expansion"
+      ],
+      "confidence": 0.9,
+      "sourceRefs": [
+        {
+          "refId": "ref_auto_1",
+          "sourceId": "src_bbc_ref_welfare_2026",
+          "evidenceSnippet": ""
+        }
+      ],
+      "citationMap": {
+        "src_bbc_ref_welfare_2026": []
+      },
+      "embeddingRef": "emb_chunk_ref_transport_heathrow_2026",
+      "updatedAt": "2026-02-18",
+      "createdAt": "2026-02-18"
+    },
+    {
+      "chunkId": "chunk_grn_env_netzero_2026",
+      "party": "green",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.net_zero"
+      ],
+      "text": "The Green Party states the UK should transition to a zero-carbon society as soon as possible, more than a decade ahead of the 2050 target. The party proposes wind to provide around 70% of the UK's electricity by 2030, with delivery of 80GW offshore wind, 53GW onshore wind, and 100GW solar by 2035.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_energy_manifesto",
+          "evidenceSnippet": "We would push the Government to transition to a zero-carbon society as soon as possible, and more than a decade ahead of 2050. Wind to provide around 70% of the UK's electricity by 2030. Delivery of 80GW of offshore wind, 53 GW of onshore wind, and 100 GW of solar by 2035.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "net zero",
+        "wind power",
+        "offshore wind",
+        "onshore wind",
+        "solar",
+        "zero carbon"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_env_netzero_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_env_fossilfuels_2026",
+      "party": "green",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.energy"
+      ],
+      "text": "The Green Party proposes to cancel recent fossil fuel licences including Rosebank, stop all new fossil fuel extraction projects in the UK, remove all oil and gas subsidies, and introduce a carbon tax on all fossil fuel imports and domestic extraction based on greenhouse gas emissions produced when fuel is burned.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_energy_manifesto",
+          "evidenceSnippet": "Cancel recent fossil fuel licences such as for Rosebank and stop all new fossil fuel extraction projects in the UK. Remove all oil and gas subsidies. Introduce a carbon tax on all fossil fuel imports and domestic extraction, based on greenhouse gas emissions produced when fuel is burned.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "fossil fuels",
+        "rosebank",
+        "oil and gas",
+        "subsidies",
+        "carbon tax"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_env_fossilfuels_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_env_nuclear_2026",
+      "party": "green",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.energy"
+      ],
+      "text": "The Green Party proposes to phase out nuclear energy. The party states nuclear power is unsafe, more expensive than renewables, too slow given the pace of climate action needed, creates unmanageable quantities of radioactive waste, and is linked with the production of nuclear weapons.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_energy_manifesto",
+          "evidenceSnippet": "We want to see the phase-out of nuclear energy, which is unsafe and much more expensive than renewables. The development of nuclear power stations is too slow given the pace of action we need on climate. They also create unmanageable quantities of radioactive waste and are inextricably linked with the production of nuclear weapons.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "nuclear energy",
+        "phase out",
+        "renewables",
+        "radioactive waste"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_env_nuclear_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_health_ae_2026",
+      "party": "libdem",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.waiting_times"
+      ],
+      "text": "The Liberal Democrats propose a £1.5bn plan to give patients in England a legal right to be admitted or referred for treatment within 12 hours of arriving at A&E. The plan includes a new legal duty on ministers to ensure patients wait no longer than 12 hours to be admitted, transferred, or discharged. The party states this would make 6,000 more beds available each day by expanding hospital capacity and creating social care beds. The plan would be funded by scrapping a UK-US pharmaceuticals deal.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_libdem_ae_2026",
+          "evidenceSnippet": "The Liberal Democrats have set out a £1.5bn plan to give patients in England a legal right to be admitted or referred for treatment within 12 hours of arriving at A&E. Under the proposals, ministers would have a statutory duty to ensure patients wait no longer than 12 hours to be admitted, transferred or discharged after arriving in A&E. The Lib Dems say they will raise £1.5bn from cancelling the planned medicines deal.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "liberal democrats",
+        "nhs",
+        "a&e",
+        "12 hour wait",
+        "hospital beds",
+        "social care"
+      ],
+      "confidence": 0.94,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_ld_health_ae_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_ld_immigration_asylum_2026",
+      "party": "libdem",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.asylum"
+      ],
+      "text": "The Liberal Democrats propose using the Civil Contingencies Act to set up temporary 'Nightingale processing centres' to clear the asylum backlog. The party proposes increasing asylum case workers from 2,000 to 4,000, ending the use of asylum hotels by 2029, ending the ban on asylum seekers working, and moving asylum seekers from hotels into their own accommodation.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_libdem_asylum_2025",
+          "evidenceSnippet": "The government should use emergency wartime powers to clear the asylum backlog and reduce the use of hotels, the Liberal Democrats have said. Lib Dem home affairs spokeswoman Lisa Smart said her party would use the Civil Contingencies Act to set up temporary 'Nightingale processing centres' to deal with asylum claims. We want to see Nightingale processing centres set up, increase the number of case workers processing those applications from 2,000 to 4,000.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "liberal democrats",
+        "asylum",
+        "civil contingencies act",
+        "nightingale centres",
+        "asylum backlog",
+        "asylum hotels"
+      ],
+      "confidence": 0.94,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_ld_immigration_asylum_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_con_env_climateact_2026",
+      "party": "conservative",
+      "policyArea": "environment",
+      "topicIds": [
+        "environment.net_zero"
+      ],
+      "text": "The Conservative Party proposes to scrap the Climate Change Act 2008 and replace it with a strategy for 'cheap and reliable' energy. Party leader Kemi Badenoch stated the net zero by 2050 target is 'impossible' for the UK to meet. The party proposes to maximise extraction of oil and gas from the North Sea.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_conservative_climate_2025",
+          "evidenceSnippet": "The Conservatives have pledged to scrap the UK's landmark climate change legislation and replace it with a strategy for 'cheap and reliable' energy. Tory leader Kemi Badenoch said her party wanted to leave 'a cleaner environment for our children' but argued 'Labour's laws tied us in red tape, loaded us with costs, and did nothing to cut global emissions'. Badenoch has previously said the target of net zero by 2050 is 'impossible' for the UK to meet and promised to 'maximise' extraction of oil and gas from the North Sea.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "conservative",
+        "climate change act",
+        "net zero",
+        "north sea",
+        "oil and gas",
+        "kemi badenoch"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_con_env_climateact_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_econ_wealthtax_2026",
+      "party": "green",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.taxation.wealth_tax"
+      ],
+      "text": "The Green Party proposes a Wealth Tax of 1% annually on assets above £10 million and 2% on assets above £1 billion. The party proposes reform of Capital Gains Tax to align rates with income tax rates, aligning tax rates on investment income with tax and National Insurance rates on employment income, and removing the Upper Earnings Limit on National Insurance. The party estimates these changes could raise £50-70bn per year by end of Parliament.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_economy_manifesto",
+          "evidenceSnippet": "A Wealth Tax of 1% annually on assets above £10 million and of 2% on assets above £1bn. Only a tiny minority of people would pay this tax. Reform of Capital Gains Tax (CGT) to align the rates paid by taxpayers on income and taxable gains. Aligning the tax rates on investment income with the tax and National Insurance Contribution rates on employment income. Removing the Upper Earnings Limit that restricts the amount of National Insurance paid by high earners. We estimate that by the end of the next Parliament these changes could raise additional revenue of between £50 and £70bn per year in 2024 prices.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "wealth tax",
+        "capital gains tax",
+        "national insurance",
+        "taxation"
+      ],
+      "confidence": 0.96,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_econ_wealthtax_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_health_nhsfunding_2026",
+      "party": "green",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.nhs_funding",
+        "healthcare.primary_care",
+        "healthcare.social_care"
+      ],
+      "text": "The Green Party proposes additional NHS expenditure of £8bn in the first full year of the next Parliament, rising to £28bn by 2030. The party proposes additional capital spending of at least £20bn over five years for hospital building and repair. Primary care funding would increase by £1.5bn annually by 2030. NHS dentistry investment would reach £3bn per year by 2030. Public health budgets would be restored to 2015/16 levels with an immediate £1.5bn annual increase. Mental health funding would be increased to equal footing with physical health care.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_healthcare_manifesto",
+          "evidenceSnippet": "We estimate that the NHS in England will require additional annual expenditure of £8bn in the first full year of the next Parliament, rising to £28bn in total by 2030. Additional capital spending of at least £20bn is needed over the next five years for hospital building and repair. Increasing the allocation of funding to primary medical care, with additional annual spending reaching £1.5bn by 2030. Additional investment in NHS dentistry reaching £3bn a year by 2030. Restoring public health budgets to 2015/16 levels with an immediate annual increase of £1.5bn. Increased funding for mental health care, putting it on an equal footing with physical health care.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "nhs",
+        "healthcare funding",
+        "dentistry",
+        "mental health",
+        "primary care"
+      ],
+      "confidence": 0.96,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_health_nhsfunding_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_grn_immigration_asylum_2026",
+      "party": "green",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.asylum"
+      ],
+      "text": "The Green Party proposes to establish safe routes for those fleeing persecution, war, or climate disaster to arrive in the country of their choice. The party commits to accepting at least 10,000 refugees annually under the UN Resettlement Programme. Asylum claims would be treated as admissible regardless of route of arrival. Applications would be determined within 3 months. All applicants would be offered legal representation. Asylum seekers would be allowed to work immediately and housed within the community. The party proposes to establish a visa system at UK embassies abroad or online for the purpose of claiming asylum.",
+      "sourceRefs": [
+        {
+          "sourceId": "greenparty_asylum_policy_2021",
+          "evidenceSnippet": "To work with other countries to establish safe routes by which those fleeing persecution, war, or climate disaster may arrive in the country of their choice to make their case. In the interim, we will commit to accepting at least 10,000 refugees annually under the UN Resettlement Programme. Claims will treated as admissible regardless of the route by which the applicants have arrived. Applications will be determined within a period of three months. All applicants will be offered legal representation. The Department of Migration will announce its intent to establish, in consultation with other countries, a system whereby it will be possible for those requiring it to obtain at UK embassies abroad, or online, a visa for the sole purpose of entering the UK to make a claim for asylum or protection.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "green party",
+        "asylum",
+        "refugees",
+        "safe routes",
+        "immigration",
+        "un resettlement"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_grn_immigration_asylum_2026",
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "chunkId": "chunk_con_healthcare_strikes_2025",
+      "party": "conservative",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.workforce"
+      ],
+      "text": "The Conservative Party proposes to ban strikes by all NHS doctors if they return to power. The party would introduce legislation for minimum service levels and block doctors taking widespread industrial action. Doctors would be placed under the same restrictions that apply to police officers, soldiers, and prison officers. Kemi Badenoch announced this policy on July 27, 2025.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_con_doctor_strike_ban_2025",
+          "evidenceSnippet": "Kemi Badenoch has said the Conservatives will ban strikes by all NHS doctors if they return to power. The Tory leader said her party would introduce legislation for minimum service levels and block doctors taking widespread industrial action, placing them under the same restrictions that apply to police officers, soldiers and prison officers.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "NHS",
+        "doctors",
+        "strikes",
+        "minimum service levels",
+        "healthcare workforce"
+      ],
+      "confidence": 0.95,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_con_healthcare_strikes_2025",
+      "createdAt": "2026-02-18T10:20:00Z",
+      "updatedAt": "2026-02-18T10:20:00Z"
+    },
+    {
+      "chunkId": "chunk_libdem_healthcare_ae_2026",
+      "party": "libdem",
+      "policyArea": "healthcare",
+      "topicIds": [
+        "healthcare.waiting_times"
+      ],
+      "text": "The Liberal Democrats propose a £1.5 billion spending plan to end 12-hour A&E waits. Party leader Ed Davey announced the plan on January 13, 2026, calling it a solution to the \"deadly corridor crisis\" in the NHS. The party claims the plan would end 12-hour A&E waits within one year. Currently, 30,000 people wait for over 12 hours in A&E departments every week.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_libdem_ae_plan_2026",
+          "evidenceSnippet": "Party leader Ed Davey calls for £1.5bn to be spent on ending a 'deadly corridor crisis' in the NHS. Ed Davey has claimed the plan would end 12-hour A&E waits within a year. 30000 people wait for over 12 hours in A&E departments every single week.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "NHS",
+        "A&E",
+        "waiting times",
+        "emergency care",
+        "£1.5 billion"
+      ],
+      "confidence": 0.94,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_libdem_healthcare_ae_2026",
+      "createdAt": "2026-02-18T10:20:00Z",
+      "updatedAt": "2026-02-18T10:20:00Z"
+    },
+    {
+      "chunkId": "chunk_con_immigration_borders_2025",
+      "party": "conservative",
+      "policyArea": "immigration",
+      "topicIds": [
+        "immigration.border_security",
+        "immigration.enforcement"
+      ],
+      "text": "The Conservative Party announced its BORDERS Plan on October 5, 2025, pledging to remove 750,000 illegal immigrants within five years at a rate of 150,000 per year. The plan includes banning people who enter the UK without permission from ever claiming asylum, preventing rejected asylum seekers from challenging decisions in courts with appeals handled by Home Office officials instead, and leaving the European Convention on Human Rights (ECHR). The party would rebrand the Home Office immigration enforcement unit as a \"Removals Force\" with its budget doubled by an extra £820 million per year to a total of £1.6 billion annually. The plan would abolish the Immigration Tribunal and taxpayer-funded legal aid in immigration cases.",
+      "sourceRefs": [
+        {
+          "sourceId": "bbc_con_borders_plan_2025",
+          "evidenceSnippet": "The Conservatives say they would task officials with removing 750,000 illegal immigrants within five years, under Trump-style deportation plans. The party says it would give the new unit a 'mandate' to remove at least 150,000 people each year. It would also prevent those whose claims are rejected from challenging decisions in the courts, with appeals instead handled by Home Office officials. The Tories also plan to abolish taxpayer-funded legal aid in immigration cases.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "immigration",
+        "BORDERS plan",
+        "deportation",
+        "ECHR",
+        "asylum",
+        "Removals Force"
+      ],
+      "confidence": 0.96,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_con_immigration_borders_2025",
+      "createdAt": "2026-02-18T10:20:00Z",
+      "updatedAt": "2026-02-18T10:20:00Z"
+    },
+    {
+      "chunkId": "chunk_libdem_economy_growth_dept_2026",
+      "party": "libdem",
+      "policyArea": "economy",
+      "topicIds": [
+        "economy.employment"
+      ],
+      "text": "The Liberal Democrats announced on February 11, 2026, a plan to replace the Treasury and Department for Business with a new Department for Growth. Daisy Cooper, the party's deputy leader and Treasury spokesperson, stated the aim is to create a more cohesive and long-term economic vision for the UK. Cooper said a \"Treasury brain\" mindset based around short-term fiscal imperatives was dragging the country down. The new department would be moved to Birmingham.",
+      "sourceRefs": [
+        {
+          "sourceId": "guardian_libdem_growth_dept_2026",
+          "evidenceSnippet": "The Liberal Democrats would replace the Treasury and Department for Business with a new department for growth, with the aim of creating a more cohesive and long-term economic vision for the UK. Daisy Cooper, the Lib Dems' deputy leader and Treasury spokesperson, said a 'Treasury brain' mindset based around short-term fiscal imperatives was dragging the country down.",
+          "refId": "ref_auto_1"
+        }
+      ],
+      "keywords": [
+        "economy",
+        "Treasury",
+        "Department for Growth",
+        "economic growth",
+        "Birmingham"
+      ],
+      "confidence": 0.93,
+      "citationMap": {},
+      "embeddingRef": "emb_chunk_libdem_economy_growth_dept_2026",
+      "createdAt": "2026-02-18T10:20:00Z",
+      "updatedAt": "2026-02-18T10:20:00Z"
+    }
+  ]
+}

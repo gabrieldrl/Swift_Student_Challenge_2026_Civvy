@@ -1,0 +1,472 @@
+{
+  "defaultHomeAddress": {
+    "displayAddress": "1 Example Street, Exampleton, AA1 1AA",
+    "postcode": "AA1 1AA",
+    "slug": "demo-home",
+    "latitude": null,
+    "longitude": null
+  },
+  "records": [
+    {
+      "resolvedHomeAddress": {
+        "displayAddress": "1 Example Street, Exampleton, AA1 1AA",
+        "postcode": "AA1 1AA",
+        "slug": "demo-home",
+        "latitude": null,
+        "longitude": null
+      },
+      "electionResponse": {
+        "dates": [
+          {
+            "date": "2026-05-07",
+            "polling_station": {
+              "polling_station_known": true,
+              "station": {
+                "id": "ps-lon-001",
+                "properties": {
+                  "address": "Example Hall, Example Road, Exampleton, AA1 1AA"
+                },
+                "geometry": null
+              }
+            },
+            "ballots": [
+              {
+                "ballot_paper_id": "local.southwark.london-bridge-and-west-bermondsey.2026-05-07",
+                "ballot_title": "Southwark local election London Bridge and West Bermondsey",
+                "seats_contested": 1,
+                "candidates": [
+                  {
+                    "person": {
+                      "ynr_id": 81001,
+                      "name": "Candidate 81001"
+                    },
+                    "party": {
+                      "party_id": "party:53",
+                      "party_name": "Labour Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 81002,
+                      "name": "Candidate 81002"
+                    },
+                    "party": {
+                      "party_id": "party:52",
+                      "party_name": "Conservative and Unionist Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 81003,
+                      "name": "Candidate 81003"
+                    },
+                    "party": {
+                      "party_id": "party:119",
+                      "party_name": "Liberal Democrats"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 81004,
+                      "name": "Candidate 81004"
+                    },
+                    "party": {
+                      "party_id": "party:90",
+                      "party_name": "Green Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 81005,
+                      "name": "Candidate 81005"
+                    },
+                    "party": {
+                      "party_id": "party:7931",
+                      "party_name": "Reform UK"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "electoral_services": {
+          "name": "Example Electoral Services",
+          "email": "elections@example.com",
+          "phone": "00000 000000",
+          "website": "https://example.com/elections",
+          "postcode": "AA1 1AA"
+        },
+        "address_picker": false,
+        "addresses": []
+      }
+    },
+    {
+      "resolvedHomeAddress": {
+        "displayAddress": "1 Example Street, Exampleton, AA1 1AA",
+        "postcode": "AA1 1AA",
+        "slug": "demo-home",
+        "latitude": null,
+        "longitude": null
+      },
+      "electionResponse": {
+        "dates": [
+          {
+            "date": "2026-05-07",
+            "polling_station": {
+              "polling_station_known": true,
+              "station": {
+                "id": "ps-nor-001",
+                "properties": {
+                  "address": "Example Hall, Example Road, Exampleton, AA1 1AA"
+                },
+                "geometry": null
+              }
+            },
+            "ballots": [
+              {
+                "ballot_paper_id": "local.northumberland.alnwick.2026-05-07",
+                "ballot_title": "Northumberland local election Alnwick",
+                "seats_contested": 1,
+                "candidates": [
+                  {
+                    "person": {
+                      "ynr_id": 82001,
+                      "name": "Candidate 82001"
+                    },
+                    "party": {
+                      "party_id": "party:52",
+                      "party_name": "Conservative and Unionist Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 82002,
+                      "name": "Candidate 82002"
+                    },
+                    "party": {
+                      "party_id": "party:53",
+                      "party_name": "Labour Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 82003,
+                      "name": "Candidate 82003"
+                    },
+                    "party": {
+                      "party_id": "party:90",
+                      "party_name": "Green Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 82004,
+                      "name": "Candidate 82004"
+                    },
+                    "party": {
+                      "party_id": "party:7931",
+                      "party_name": "Reform UK"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  }
+                ]
+              },
+              {
+                "ballot_paper_id": "mayor.north-east-combined-authority.2026-05-07",
+                "ballot_title": "North East Combined Authority mayoral election",
+                "seats_contested": 1,
+                "candidates": [
+                  {
+                    "person": {
+                      "ynr_id": 82005,
+                      "name": "Candidate 82005"
+                    },
+                    "party": {
+                      "party_id": "party:53",
+                      "party_name": "Labour Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 82006,
+                      "name": "Candidate 82006"
+                    },
+                    "party": {
+                      "party_id": "party:52",
+                      "party_name": "Conservative and Unionist Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 82007,
+                      "name": "Candidate 82007"
+                    },
+                    "party": {
+                      "party_id": "party:7931",
+                      "party_name": "Reform UK"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "electoral_services": {
+          "name": "Example Electoral Services",
+          "email": "elections@example.com",
+          "phone": "00000 000000",
+          "website": "https://example.com/elections",
+          "postcode": "AA1 1AA"
+        },
+        "address_picker": false,
+        "addresses": []
+      }
+    },
+    {
+      "resolvedHomeAddress": {
+        "displayAddress": "1 Example Street, Exampleton, AA1 1AA",
+        "postcode": "AA1 1AA",
+        "slug": "demo-home",
+        "latitude": null,
+        "longitude": null
+      },
+      "electionResponse": {
+        "dates": [
+          {
+            "date": "2026-11-12",
+            "polling_station": {
+              "polling_station_known": true,
+              "station": {
+                "id": "ps-bar-001",
+                "properties": {
+                  "address": "Example Hall, Example Road, Exampleton, AA1 1AA"
+                },
+                "geometry": null
+              }
+            },
+            "ballots": [
+              {
+                "ballot_paper_id": "local.north-devon.barnstaple-central.2026-11-12",
+                "ballot_title": "North Devon local by-election Barnstaple Central",
+                "seats_contested": 1,
+                "candidates": [
+                  {
+                    "person": {
+                      "ynr_id": 83001,
+                      "name": "Candidate 83001"
+                    },
+                    "party": {
+                      "party_id": "party:53",
+                      "party_name": "Labour Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 83002,
+                      "name": "Candidate 83002"
+                    },
+                    "party": {
+                      "party_id": "party:52",
+                      "party_name": "Conservative and Unionist Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 83003,
+                      "name": "Candidate 83003"
+                    },
+                    "party": {
+                      "party_id": "party:119",
+                      "party_name": "Liberal Democrats"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  },
+                  {
+                    "person": {
+                      "ynr_id": 83004,
+                      "name": "Candidate 83004"
+                    },
+                    "party": {
+                      "party_id": "party:90",
+                      "party_name": "Green Party"
+                    },
+                    "list_position": null,
+                    "previous_party_affiliations": null
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "electoral_services": {
+          "name": "Example Electoral Services",
+          "email": "elections@example.com",
+          "phone": "00000 000000",
+          "website": "https://example.com/elections",
+          "postcode": "AA1 1AA"
+        },
+        "address_picker": false,
+        "addresses": []
+      }
+    }
+  ],
+  "candidateDetails": [
+    {
+      "id": 81001,
+      "name": "Candidate 81001",
+      "email": "candidate-81001@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 81002,
+      "name": "Candidate 81002",
+      "email": "candidate-81002@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 81003,
+      "name": "Candidate 81003",
+      "email": "candidate-81003@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 81004,
+      "name": "Candidate 81004",
+      "email": "candidate-81004@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 81005,
+      "name": "Candidate 81005",
+      "email": "candidate-81005@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82001,
+      "name": "Candidate 82001",
+      "email": "candidate-82001@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82002,
+      "name": "Candidate 82002",
+      "email": "candidate-82002@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82003,
+      "name": "Candidate 82003",
+      "email": "candidate-82003@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82004,
+      "name": "Candidate 82004",
+      "email": "candidate-82004@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82005,
+      "name": "Candidate 82005",
+      "email": "candidate-82005@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82006,
+      "name": "Candidate 82006",
+      "email": "candidate-82006@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 82007,
+      "name": "Candidate 82007",
+      "email": "candidate-82007@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 83001,
+      "name": "Candidate 83001",
+      "email": "candidate-83001@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 83002,
+      "name": "Candidate 83002",
+      "email": "candidate-83002@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 83003,
+      "name": "Candidate 83003",
+      "email": "candidate-83003@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    },
+    {
+      "id": 83004,
+      "name": "Candidate 83004",
+      "email": "candidate-83004@example.com",
+      "gender": null,
+      "birthDate": null,
+      "thumbnail": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "uk-democracy",
+    "title": "How UK democracy works",
+    "isInteractive": true,
+    "description": "Understand Parliament, voting systems and how laws are made.",
+    "minRead": 4,
+    "heroImageName": "parliament-from-the-bridge",
+    "sections": [
+      {
+        "type": "text",
+        "title": "What is Parliament?",
+        "content": "Parliament is the UK's law-making body. It has three parts: the House of Commons (elected MPs), the House of Lords (appointed and hereditary members who review and suggest changes to laws), and the Crown (the King or Queen, who gives formal approval to new laws). The government is formed by the party that can command a majority in the House of Commons, and it is Parliament's job to pass laws, set taxes, and hold the government to account through debates, questions, and votes."
+      },
+      {
+        "type": "text",
+        "title": "The House of Commons",
+        "content": "The House of Commons is made up of 650 Members of Parliament (MPs). Each MP represents a constituency (a local area). Voters in each constituency choose one MP in a general election using the 'first past the post' system: the candidate with the most votes wins. The party that wins the most constituencies usually forms the government, and its leader becomes Prime Minister. The Commons debates new laws, votes on them, and scrutinises the work of the government through Select Committees and Prime Minister's Questions."
+      },
+      {
+        "type": "interactive",
+        "title": "Explore the House of Commons",
+        "componentId": "house-of-commons-slider"
+      },
+      {
+        "type": "text",
+        "title": "How laws are made",
+        "content": "New laws start as bills. A bill is proposed, then debated and amended in the House of Commons and the House of Lords. Both Houses must agree on the final text. When they do, the bill is sent for Royal Assent: the monarch formally approves it and it becomes an Act of Parliament. This process allows different views to be heard and helps ensure that laws are carefully checked before they take effect."
+      }
+    ]
+  },
+  {
+    "id": "why-vote",
+    "title": "Why your vote matters",
+    "description": "How your vote shapes who represents you and the policies that affect you.",
+    "minRead": 3,
+    "heroImageName": "polling-station",
+    "sections": [
+      {
+        "type": "text",
+        "title": "Who represents you?",
+        "content": "Your vote decides who speaks for you in Parliament and on your local council. Those people vote on laws and policies that affect your job, your health, your education, and the environment. If you don't vote, you leave those decisions entirely to others. Voting is the main way we hold politicians to account and push for the changes we care about."
+      },
+      {
+        "type": "callout",
+        "title": "",
+        "content": "Your vote is your voice. Use it."
+      },
+      {
+        "type": "text",
+        "title": "Every vote can count",
+        "content": "In many constituencies the race between the top parties is very close. A handful of votes can change who wins the seat and sometimes who forms the government. Your single vote might be the one that tips the result. Even when your preferred candidate doesn't win, a high turnout sends a message that people care, and it strengthens the legitimacy of the outcome."
+      }
+    ]
+  },
+  {
+    "id": "fptp-vs-pr",
+    "title": "First Past the Post vs Proportional Representation",
+    "isInteractive": true,
+    "isRecommended": true,
+    "description": "See how the Commons would look under different voting systems.",
+    "minRead": 3,
+    "heroImageName": "big-ben",
+    "sections": [
+      {
+        "type": "text",
+        "title": "The 2024 general election",
+        "content": "At the July 2024 general election, the UK elected 650 MPs to the House of Commons. The country is split into 650 constituencies—each a local area with one seat. In each constituency, voters choose one candidate on the ballot. The candidate with the most votes in that area wins the seat. That system is called First Past the Post: you don't need a majority of the vote in the constituency, just more votes than anyone else."
+      },
+      {
+        "type": "text",
+        "title": "First Past the Post",
+        "content": "Under First Past the Post (FPTP), every constituency sends one MP to Parliament. The party that wins the most constituencies usually forms the government. Support for other parties is spread across the country, so a party can get a lot of votes nationwide but still win few seats if those votes don't pile up in individual constituencies. Below you can switch between the actual 2024 result (FPTP) and a Proportional Representation (PR) scenario to see how the same vote shares would change the makeup of the Commons."
+      },
+      {
+        "type": "interactive",
+        "title": "FPTP vs PR: seat distribution",
+        "componentId": "fptp-vs-pr-flourish"
+      }
+    ]
+  }
+]

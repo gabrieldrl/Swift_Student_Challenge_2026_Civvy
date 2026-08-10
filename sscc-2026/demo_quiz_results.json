@@ -1,0 +1,45 @@
+{
+  "userBeliefsSummary": "Your answers suggest you care about public services and fairness, with a mix of support for state investment and personal responsibility. You lean toward parties that back stronger NHS and education funding while being cautious about tax.",
+  "userBeliefsHighlights": [
+    { "word": "public services", "question": "What are public services?" },
+    { "word": "state investment", "question": "What does state investment mean?" },
+    { "word": "NHS", "question": "How is the NHS funded?" }
+  ],
+  "partySummaries": {
+    "Labour": {
+      "summary": "Your views align closely with Labour on health, education and tax. You agree with them on NHS funding and using tax to pay for public services.",
+      "highlights": [
+        { "word": "NHS funding", "question": "What is Labour's NHS policy?" },
+        { "word": "tax", "question": "How does Labour use tax?" }
+      ]
+    },
+    "Liberal Democrats": {
+      "summary": "You match the Liberal Democrats on several issues, especially education and civil liberties. Your answers show similar priorities on tuition and fair votes.",
+      "highlights": [
+        { "word": "tuition", "question": "What do the Lib Dems say about tuition?" },
+        { "word": "fair votes", "question": "What is fair votes reform?" }
+      ]
+    },
+    "Green": {
+      "summary": "You share some Green priorities on climate and public spending. Your answers show overlap on environment and support for stronger public services.",
+      "highlights": [
+        { "word": "climate", "question": "What are the Green Party's climate policies?" },
+        { "word": "public spending", "question": "How would Greens fund their plans?" }
+      ]
+    },
+    "Reform UK": {
+      "summary": "Your answers place you further from Reform UK on most issues. You tend to favour more state involvement than Reform's lower-tax, smaller-state approach.",
+      "highlights": [
+        { "word": "lower-tax", "question": "What is Reform UK's tax policy?" },
+        { "word": "smaller-state", "question": "What does smaller state mean?" }
+      ]
+    },
+    "Conservatives": {
+      "summary": "You align with the Conservatives on some economic and immigration questions but differ on health and education spending. Your mix of views shows partial overlap.",
+      "highlights": [
+        { "word": "economic", "question": "What are Conservative economic policies?" },
+        { "word": "immigration", "question": "What is the Conservative immigration stance?" }
+      ]
+    }
+  }
+}

@@ -38,7 +38,7 @@
                   {
                     "person": {
                       "ynr_id": 81001,
-                      "name": "Candidate 81001"
+                      "name": "Amara Okafor"
                     },
                     "party": {
                       "party_id": "party:53",
@@ -50,7 +50,7 @@
                   {
                     "person": {
                       "ynr_id": 81002,
-                      "name": "Candidate 81002"
+                      "name": "Edward Hargreaves"
                     },
                     "party": {
                       "party_id": "party:52",
@@ -62,7 +62,7 @@
                   {
                     "person": {
                       "ynr_id": 81003,
-                      "name": "Candidate 81003"
+                      "name": "Nadia Rahman"
                     },
                     "party": {
                       "party_id": "party:119",
@@ -74,7 +74,7 @@
                   {
                     "person": {
                       "ynr_id": 81004,
-                      "name": "Candidate 81004"
+                      "name": "Tomasz Kowalski"
                     },
                     "party": {
                       "party_id": "party:90",
@@ -86,7 +86,7 @@
                   {
                     "person": {
                       "ynr_id": 81005,
-                      "name": "Candidate 81005"
+                      "name": "Gareth Pugh"
                     },
                     "party": {
                       "party_id": "party:7931",
@@ -142,7 +142,7 @@
                   {
                     "person": {
                       "ynr_id": 82001,
-                      "name": "Candidate 82001"
+                      "name": "Oliver Thackeray"
                     },
                     "party": {
                       "party_id": "party:52",
@@ -154,7 +154,7 @@
                   {
                     "person": {
                       "ynr_id": 82002,
-                      "name": "Candidate 82002"
+                      "name": "Fiona Mackenzie"
                     },
                     "party": {
                       "party_id": "party:53",
@@ -166,7 +166,7 @@
                   {
                     "person": {
                       "ynr_id": 82003,
-                      "name": "Candidate 82003"
+                      "name": "Rowan Ashby"
                     },
                     "party": {
                       "party_id": "party:90",
@@ -178,7 +178,7 @@
                   {
                     "person": {
                       "ynr_id": 82004,
-                      "name": "Candidate 82004"
+                      "name": "Derek Hollis"
                     },
                     "party": {
                       "party_id": "party:7931",
@@ -197,7 +197,7 @@
                   {
                     "person": {
                       "ynr_id": 82005,
-                      "name": "Candidate 82005"
+                      "name": "Imani Clarke"
                     },
                     "party": {
                       "party_id": "party:53",
@@ -209,7 +209,7 @@
                   {
                     "person": {
                       "ynr_id": 82006,
-                      "name": "Candidate 82006"
+                      "name": "Peter Vance"
                     },
                     "party": {
                       "party_id": "party:52",
@@ -221,7 +221,7 @@
                   {
                     "person": {
                       "ynr_id": 82007,
-                      "name": "Candidate 82007"
+                      "name": "Colin Aldridge"
                     },
                     "party": {
                       "party_id": "party:7931",
@@ -277,7 +277,7 @@
                   {
                     "person": {
                       "ynr_id": 83001,
-                      "name": "Candidate 83001"
+                      "name": "Maya Fernandez"
                     },
                     "party": {
                       "party_id": "party:53",
@@ -289,7 +289,7 @@
                   {
                     "person": {
                       "ynr_id": 83002,
-                      "name": "Candidate 83002"
+                      "name": "Richard Penhale"
                     },
                     "party": {
                       "party_id": "party:52",
@@ -301,7 +301,7 @@
                   {
                     "person": {
                       "ynr_id": 83003,
-                      "name": "Candidate 83003"
+                      "name": "Joanna Kerslake"
                     },
                     "party": {
                       "party_id": "party:119",
@@ -313,7 +313,7 @@
                   {
                     "person": {
                       "ynr_id": 83004,
-                      "name": "Candidate 83004"
+                      "name": "Ben Oyelaran"
                     },
                     "party": {
                       "party_id": "party:90",
@@ -342,128 +342,128 @@
   "candidateDetails": [
     {
       "id": 81001,
-      "name": "Candidate 81001",
-      "email": "candidate-81001@example.com",
+      "name": "Amara Okafor",
+      "email": "amara.okafor@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 81002,
-      "name": "Candidate 81002",
-      "email": "candidate-81002@example.com",
+      "name": "Edward Hargreaves",
+      "email": "edward.hargreaves@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 81003,
-      "name": "Candidate 81003",
-      "email": "candidate-81003@example.com",
+      "name": "Nadia Rahman",
+      "email": "nadia.rahman@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 81004,
-      "name": "Candidate 81004",
-      "email": "candidate-81004@example.com",
+      "name": "Tomasz Kowalski",
+      "email": "tomasz.kowalski@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 81005,
-      "name": "Candidate 81005",
-      "email": "candidate-81005@example.com",
+      "name": "Gareth Pugh",
+      "email": "gareth.pugh@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82001,
-      "name": "Candidate 82001",
-      "email": "candidate-82001@example.com",
+      "name": "Oliver Thackeray",
+      "email": "oliver.thackeray@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82002,
-      "name": "Candidate 82002",
-      "email": "candidate-82002@example.com",
+      "name": "Fiona Mackenzie",
+      "email": "fiona.mackenzie@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82003,
-      "name": "Candidate 82003",
-      "email": "candidate-82003@example.com",
+      "name": "Rowan Ashby",
+      "email": "rowan.ashby@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82004,
-      "name": "Candidate 82004",
-      "email": "candidate-82004@example.com",
+      "name": "Derek Hollis",
+      "email": "derek.hollis@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82005,
-      "name": "Candidate 82005",
-      "email": "candidate-82005@example.com",
+      "name": "Imani Clarke",
+      "email": "imani.clarke@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82006,
-      "name": "Candidate 82006",
-      "email": "candidate-82006@example.com",
+      "name": "Peter Vance",
+      "email": "peter.vance@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 82007,
-      "name": "Candidate 82007",
-      "email": "candidate-82007@example.com",
+      "name": "Colin Aldridge",
+      "email": "colin.aldridge@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 83001,
-      "name": "Candidate 83001",
-      "email": "candidate-83001@example.com",
+      "name": "Maya Fernandez",
+      "email": "maya.fernandez@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 83002,
-      "name": "Candidate 83002",
-      "email": "candidate-83002@example.com",
+      "name": "Richard Penhale",
+      "email": "richard.penhale@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 83003,
-      "name": "Candidate 83003",
-      "email": "candidate-83003@example.com",
+      "name": "Joanna Kerslake",
+      "email": "joanna.kerslake@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null
     },
     {
       "id": 83004,
-      "name": "Candidate 83004",
-      "email": "candidate-83004@example.com",
+      "name": "Ben Oyelaran",
+      "email": "ben.oyelaran@example.com",
       "gender": null,
       "birthDate": null,
       "thumbnail": null

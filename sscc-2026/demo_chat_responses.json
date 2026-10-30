@@ -407,12 +407,12 @@
       ]
     },
     {
-      "question": "What are Candidate 81001's top three policy priorities as a Labour Party candidate?",
+      "question": "What are Amara Okafor's top three policy priorities as a Labour Party candidate?",
       "searchSteps": [
         "Labour: Labour local government and Southwark priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "As a **Labour** candidate in London Bridge and West Bermondsey, **Candidate 81001**'s priorities typically align with Labour's focus on **housing** (affordable and social), **NHS and local health** (waiting lists, GP access), and **education and youth** (school funding, youth services). Check her campaign materials for her exact top three.",
+      "step6Response": "As a **Labour** candidate in London Bridge and West Bermondsey, **Amara Okafor**'s priorities typically align with Labour's focus on **housing** (affordable and social), **NHS and local health** (waiting lists, GP access), and **education and youth** (school funding, youth services). Check their campaign materials for their exact top three.",
       "step6Sources": [
         {
           "sourceId": "demo-labour",
@@ -422,12 +422,12 @@
       ]
     },
     {
-      "question": "How would Candidate 81001 deliver Labour Party promises in this area?",
+      "question": "How would Amara Okafor deliver Labour Party promises in this area?",
       "searchSteps": [
         "Labour: Labour delivery in local government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81001** would deliver **Labour** promises in Southwark by working with the council on planning and housing, supporting local NHS and school funding, and pushing for better transport and youth services.",
+      "step6Response": "**Amara Okafor** would deliver **Labour** promises in Southwark by working with the council on planning and housing, supporting local NHS and school funding, and pushing for better transport and youth services.",
       "step6Sources": [
         {
           "sourceId": "demo-labour",
@@ -437,12 +437,12 @@
       ]
     },
     {
-      "question": "What does Candidate 81001 plan to change first if elected?",
+      "question": "What does Amara Okafor plan to change first if elected?",
       "searchSteps": [
         "Labour: Labour first priorities in government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81001** would likely prioritise **housing and planning**, **local NHS and GP access**, or **school and youth provision**. Check her manifesto or campaign for her specific first priority.",
+      "step6Response": "**Amara Okafor** would likely prioritise **housing and planning**, **local NHS and GP access**, or **school and youth provision**. Check their manifesto or campaign for their specific first priority.",
       "step6Sources": [
         {
           "sourceId": "demo-labour",
@@ -452,12 +452,12 @@
       ]
     },
     {
-      "question": "What are Candidate 81002's top three policy priorities as a Conservative and Unionist Party candidate?",
+      "question": "What are Edward Hargreaves's top three policy priorities as a Conservative and Unionist Party candidate?",
       "searchSteps": [
         "Conservative: Conservative local government priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "As a **Conservative** candidate, **Candidate 81002**'s priorities typically align with Conservative focus on **lower taxes and fiscal responsibility**, **support for business and high streets**, and **crime and community safety**. Check his campaign or local Conservative association for his exact top three.",
+      "step6Response": "As a **Conservative** candidate, **Edward Hargreaves**'s priorities typically align with Conservative focus on **lower taxes and fiscal responsibility**, **support for business and high streets**, and **crime and community safety**. Check their campaign or local Conservative association for their exact top three.",
       "step6Sources": [
         {
           "sourceId": "demo-conservative",
@@ -467,12 +467,12 @@
       ]
     },
     {
-      "question": "How would Candidate 81002 deliver Conservative and Unionist Party promises in this area?",
+      "question": "How would Edward Hargreaves deliver Conservative and Unionist Party promises in this area?",
       "searchSteps": [
         "Conservative: Conservative delivery in local government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81002** would deliver **Conservative** promises locally by supporting lower council tax where possible, backing local businesses and planning that encourages growth, and working with police and community groups on safety.",
+      "step6Response": "**Edward Hargreaves** would deliver **Conservative** promises locally by supporting lower council tax where possible, backing local businesses and planning that encourages growth, and working with police and community groups on safety.",
       "step6Sources": [
         {
           "sourceId": "demo-conservative",
@@ -482,12 +482,12 @@
       ]
     },
     {
-      "question": "What does Candidate 81002 plan to change first if elected?",
+      "question": "What does Edward Hargreaves plan to change first if elected?",
       "searchSteps": [
         "Conservative: Conservative first priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81002** would likely prioritise **business and high street support**, **crime and antisocial behaviour**, or **council tax and value for money**. Check his campaign or local Conservative website.",
+      "step6Response": "**Edward Hargreaves** would likely prioritise **business and high street support**, **crime and antisocial behaviour**, or **council tax and value for money**. Check their campaign or local Conservative website.",
       "step6Sources": [
         {
           "sourceId": "demo-conservative",
@@ -497,12 +497,12 @@
       ]
     },
     {
-      "question": "What are Candidate 81003's top three policy priorities as a Liberal Democrats candidate?",
+      "question": "What are Nadia Rahman's top three policy priorities as a Liberal Democrats candidate?",
       "searchSteps": [
         "Liberal Democrats: Liberal Democrat local priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "As a **Liberal Democrats** candidate, **Candidate 81003**'s priorities typically align with the Lib Dems' focus on **fairer voting and political reform**, **education and youth** (tuition, votes at 16), and **housing and environment**. Check her campaign or local Lib Dem site for her exact top three.",
+      "step6Response": "As a **Liberal Democrats** candidate, **Nadia Rahman**'s priorities typically align with the Lib Dems' focus on **fairer voting and political reform**, **education and youth** (tuition, votes at 16), and **housing and environment**. Check their campaign or local Lib Dem site for their exact top three.",
       "step6Sources": [
         {
           "sourceId": "demo-libdem",
@@ -512,12 +512,12 @@
       ]
     },
     {
-      "question": "How would Candidate 81003 deliver Liberal Democrats promises in this area?",
+      "question": "How would Nadia Rahman deliver Liberal Democrats promises in this area?",
       "searchSteps": [
         "Liberal Democrats: Lib Dem delivery in local government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81003** would deliver **Liberal Democrat** promises by championing affordable housing and planning reform, supporting schools and youth services, and pushing for greener transport and environmental action.",
+      "step6Response": "**Nadia Rahman** would deliver **Liberal Democrat** promises by championing affordable housing and planning reform, supporting schools and youth services, and pushing for greener transport and environmental action.",
       "step6Sources": [
         {
           "sourceId": "demo-libdem",
@@ -527,12 +527,12 @@
       ]
     },
     {
-      "question": "What does Candidate 81003 plan to change first if elected?",
+      "question": "What does Nadia Rahman plan to change first if elected?",
       "searchSteps": [
         "Liberal Democrats: Lib Dem first priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81003** would likely prioritise **housing and planning**, **education and youth**, or **climate and transport**. Check her campaign or the local Liberal Democrat team.",
+      "step6Response": "**Nadia Rahman** would likely prioritise **housing and planning**, **education and youth**, or **climate and transport**. Check their campaign or the local Liberal Democrat team.",
       "step6Sources": [
         {
           "sourceId": "demo-libdem",
@@ -542,12 +542,12 @@
       ]
     },
     {
-      "question": "What are Candidate 81004's top three policy priorities as a Green Party candidate?",
+      "question": "What are Tomasz Kowalski's top three policy priorities as a Green Party candidate?",
       "searchSteps": [
         "Green: Green Party local priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "As a **Green Party** candidate, **Candidate 81004**'s priorities typically align with Greens' focus on **climate and environment** (net zero, green transport), **housing and inequality** (affordable housing, tenants' rights), and **public services** (NHS, schools, welfare). Check his campaign or local Green Party.",
+      "step6Response": "As a **Green Party** candidate, **Tomasz Kowalski**'s priorities typically align with Greens' focus on **climate and environment** (net zero, green transport), **housing and inequality** (affordable housing, tenants' rights), and **public services** (NHS, schools, welfare). Check their campaign or local Green Party.",
       "step6Sources": [
         {
           "sourceId": "demo-green",
@@ -557,12 +557,12 @@
       ]
     },
     {
-      "question": "How would Candidate 81004 deliver Green Party promises in this area?",
+      "question": "How would Tomasz Kowalski deliver Green Party promises in this area?",
       "searchSteps": [
         "Green: Green delivery in local government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81004** would deliver **Green Party** promises by pushing for greener transport and cycling, more affordable and sustainable housing, and stronger action on air quality and green spaces.",
+      "step6Response": "**Tomasz Kowalski** would deliver **Green Party** promises by pushing for greener transport and cycling, more affordable and sustainable housing, and stronger action on air quality and green spaces.",
       "step6Sources": [
         {
           "sourceId": "demo-green",
@@ -572,12 +572,12 @@
       ]
     },
     {
-      "question": "What does Candidate 81004 plan to change first if elected?",
+      "question": "What does Tomasz Kowalski plan to change first if elected?",
       "searchSteps": [
         "Green: Green first priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81004** would likely prioritise **climate and transport**, **housing and tenants' rights**, or **green spaces and biodiversity**. Check his campaign or the local Green Party.",
+      "step6Response": "**Tomasz Kowalski** would likely prioritise **climate and transport**, **housing and tenants' rights**, or **green spaces and biodiversity**. Check their campaign or the local Green Party.",
       "step6Sources": [
         {
           "sourceId": "demo-green",
@@ -587,12 +587,12 @@
       ]
     },
     {
-      "question": "What are Candidate 81005's top three policy priorities as a Reform UK candidate?",
+      "question": "What are Gareth Pugh's top three policy priorities as a Reform UK candidate?",
       "searchSteps": [
         "Reform UK: Reform UK local priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "As a **Reform UK** candidate, **Candidate 81005**'s priorities typically align with Reform's focus on **lower taxes and less regulation**, **immigration and border control**, and **NHS and public service reform**. Check her campaign or Reform UK's local presence.",
+      "step6Response": "As a **Reform UK** candidate, **Gareth Pugh**'s priorities typically align with Reform's focus on **lower taxes and less regulation**, **immigration and border control**, and **NHS and public service reform**. Check their campaign or Reform UK's local presence.",
       "step6Sources": [
         {
           "sourceId": "demo-reform",
@@ -602,12 +602,12 @@
       ]
     },
     {
-      "question": "How would Candidate 81005 deliver Reform UK promises in this area?",
+      "question": "How would Gareth Pugh deliver Reform UK promises in this area?",
       "searchSteps": [
         "Reform UK: Reform delivery in local government"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81005** would deliver **Reform UK** promises locally by advocating for lower council tax and less red tape, and by supporting national Reform policies on immigration and public spending.",
+      "step6Response": "**Gareth Pugh** would deliver **Reform UK** promises locally by advocating for lower council tax and less red tape, and by supporting national Reform policies on immigration and public spending.",
       "step6Sources": [
         {
           "sourceId": "demo-reform",
@@ -617,17 +617,512 @@
       ]
     },
     {
-      "question": "What does Candidate 81005 plan to change first if elected?",
+      "question": "What does Gareth Pugh plan to change first if elected?",
       "searchSteps": [
         "Reform UK: Reform first priorities"
       ],
       "sourceCount": 2,
-      "step6Response": "**Candidate 81005** would likely prioritise **tax and spending**, **immigration and security**, or **NHS and public service reform**. Check her campaign or Reform UK's materials.",
+      "step6Response": "**Gareth Pugh** would likely prioritise **tax and spending**, **immigration and security**, or **NHS and public service reform**. Check their campaign or Reform UK's materials.",
       "step6Sources": [
         {
           "sourceId": "demo-reform",
           "title": "Reform UK",
           "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Oliver Thackeray's top three policy priorities as a Conservative and Unionist Party candidate?",
+      "searchSteps": [
+        "Conservative: Conservative local government priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Conservative** candidate, **Oliver Thackeray**'s priorities typically align with Conservative focus on **lower taxes and fiscal responsibility**, **support for business and high streets**, and **crime and community safety**. Check their campaign or local Conservative association for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "How would Oliver Thackeray deliver Conservative and Unionist Party promises in this area?",
+      "searchSteps": [
+        "Conservative: Conservative delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Oliver Thackeray** would deliver **Conservative** promises locally by supporting lower council tax where possible, backing local businesses and planning that encourages growth, and working with police and community groups on safety.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What does Oliver Thackeray plan to change first if elected?",
+      "searchSteps": [
+        "Conservative: Conservative first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Oliver Thackeray** would likely prioritise **business and high street support**, **crime and antisocial behaviour**, or **council tax and value for money**. Check their campaign or local Conservative website.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Fiona Mackenzie's top three policy priorities as a Labour Party candidate?",
+      "searchSteps": [
+        "Labour: Labour local government and Northumberland priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Labour** candidate in Alnwick, **Fiona Mackenzie**'s priorities typically align with Labour's focus on **housing** (affordable and social), **NHS and local health** (waiting lists, GP access), and **education and youth** (school funding, youth services). Check their campaign materials for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Fiona Mackenzie deliver Labour Party promises in this area?",
+      "searchSteps": [
+        "Labour: Labour delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Fiona Mackenzie** would deliver **Labour** promises in Northumberland by working with the council on planning and housing, supporting local NHS and school funding, and pushing for better transport and youth services.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Fiona Mackenzie plan to change first if elected?",
+      "searchSteps": [
+        "Labour: Labour first priorities in government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Fiona Mackenzie** would likely prioritise **housing and planning**, **local NHS and GP access**, or **school and youth provision**. Check their manifesto or campaign for their specific first priority.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What are Rowan Ashby's top three policy priorities as a Green Party candidate?",
+      "searchSteps": [
+        "Green: Green Party local priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Green Party** candidate, **Rowan Ashby**'s priorities typically align with Greens' focus on **climate and environment** (net zero, green transport), **housing and inequality** (affordable housing, tenants' rights), and **public services** (NHS, schools, welfare). Check their campaign or local Green Party.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Rowan Ashby deliver Green Party promises in this area?",
+      "searchSteps": [
+        "Green: Green delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Rowan Ashby** would deliver **Green Party** promises by pushing for greener transport and cycling, more affordable and sustainable housing, and stronger action on air quality and green spaces.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Rowan Ashby plan to change first if elected?",
+      "searchSteps": [
+        "Green: Green first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Rowan Ashby** would likely prioritise **climate and transport**, **housing and tenants' rights**, or **green spaces and biodiversity**. Check their campaign or the local Green Party.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What are Derek Hollis's top three policy priorities as a Reform UK candidate?",
+      "searchSteps": [
+        "Reform UK: Reform UK local priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Reform UK** candidate, **Derek Hollis**'s priorities typically align with Reform's focus on **lower taxes and less regulation**, **immigration and border control**, and **NHS and public service reform**. Check their campaign or Reform UK's local presence.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "How would Derek Hollis deliver Reform UK promises in this area?",
+      "searchSteps": [
+        "Reform UK: Reform delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Derek Hollis** would deliver **Reform UK** promises locally by advocating for lower council tax and less red tape, and by supporting national Reform policies on immigration and public spending.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "What does Derek Hollis plan to change first if elected?",
+      "searchSteps": [
+        "Reform UK: Reform first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Derek Hollis** would likely prioritise **tax and spending**, **immigration and security**, or **NHS and public service reform**. Check their campaign or Reform UK's materials.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Imani Clarke's top three policy priorities as a Labour Party candidate?",
+      "searchSteps": [
+        "Labour: Labour local government and the North East priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Labour** candidate in the North East mayoral election, **Imani Clarke**'s priorities typically align with Labour's focus on **housing** (affordable and social), **NHS and local health** (waiting lists, GP access), and **education and youth** (school funding, youth services). Check their campaign materials for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Imani Clarke deliver Labour Party promises in this area?",
+      "searchSteps": [
+        "Labour: Labour delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Imani Clarke** would deliver **Labour** promises in the North East by working with the council on planning and housing, supporting local NHS and school funding, and pushing for better transport and youth services.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Imani Clarke plan to change first if elected?",
+      "searchSteps": [
+        "Labour: Labour first priorities in government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Imani Clarke** would likely prioritise **housing and planning**, **local NHS and GP access**, or **school and youth provision**. Check their manifesto or campaign for their specific first priority.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What are Peter Vance's top three policy priorities as a Conservative and Unionist Party candidate?",
+      "searchSteps": [
+        "Conservative: Conservative local government priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Conservative** candidate, **Peter Vance**'s priorities typically align with Conservative focus on **lower taxes and fiscal responsibility**, **support for business and high streets**, and **crime and community safety**. Check their campaign or local Conservative association for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "How would Peter Vance deliver Conservative and Unionist Party promises in this area?",
+      "searchSteps": [
+        "Conservative: Conservative delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Peter Vance** would deliver **Conservative** promises locally by supporting lower council tax where possible, backing local businesses and planning that encourages growth, and working with police and community groups on safety.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What does Peter Vance plan to change first if elected?",
+      "searchSteps": [
+        "Conservative: Conservative first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Peter Vance** would likely prioritise **business and high street support**, **crime and antisocial behaviour**, or **council tax and value for money**. Check their campaign or local Conservative website.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Colin Aldridge's top three policy priorities as a Reform UK candidate?",
+      "searchSteps": [
+        "Reform UK: Reform UK local priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Reform UK** candidate, **Colin Aldridge**'s priorities typically align with Reform's focus on **lower taxes and less regulation**, **immigration and border control**, and **NHS and public service reform**. Check their campaign or Reform UK's local presence.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "How would Colin Aldridge deliver Reform UK promises in this area?",
+      "searchSteps": [
+        "Reform UK: Reform delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Colin Aldridge** would deliver **Reform UK** promises locally by advocating for lower council tax and less red tape, and by supporting national Reform policies on immigration and public spending.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "What does Colin Aldridge plan to change first if elected?",
+      "searchSteps": [
+        "Reform UK: Reform first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Colin Aldridge** would likely prioritise **tax and spending**, **immigration and security**, or **NHS and public service reform**. Check their campaign or Reform UK's materials.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-reform",
+          "title": "Reform UK",
+          "url": "https://www.reformuk.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Maya Fernandez's top three policy priorities as a Labour Party candidate?",
+      "searchSteps": [
+        "Labour: Labour local government and North Devon priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Labour** candidate in Barnstaple Central, **Maya Fernandez**'s priorities typically align with Labour's focus on **housing** (affordable and social), **NHS and local health** (waiting lists, GP access), and **education and youth** (school funding, youth services). Check their campaign materials for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Maya Fernandez deliver Labour Party promises in this area?",
+      "searchSteps": [
+        "Labour: Labour delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Maya Fernandez** would deliver **Labour** promises in North Devon by working with the council on planning and housing, supporting local NHS and school funding, and pushing for better transport and youth services.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Maya Fernandez plan to change first if elected?",
+      "searchSteps": [
+        "Labour: Labour first priorities in government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Maya Fernandez** would likely prioritise **housing and planning**, **local NHS and GP access**, or **school and youth provision**. Check their manifesto or campaign for their specific first priority.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-labour",
+          "title": "Labour Party",
+          "url": "https://labour.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What are Richard Penhale's top three policy priorities as a Conservative and Unionist Party candidate?",
+      "searchSteps": [
+        "Conservative: Conservative local government priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Conservative** candidate, **Richard Penhale**'s priorities typically align with Conservative focus on **lower taxes and fiscal responsibility**, **support for business and high streets**, and **crime and community safety**. Check their campaign or local Conservative association for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "How would Richard Penhale deliver Conservative and Unionist Party promises in this area?",
+      "searchSteps": [
+        "Conservative: Conservative delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Richard Penhale** would deliver **Conservative** promises locally by supporting lower council tax where possible, backing local businesses and planning that encourages growth, and working with police and community groups on safety.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What does Richard Penhale plan to change first if elected?",
+      "searchSteps": [
+        "Conservative: Conservative first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Richard Penhale** would likely prioritise **business and high street support**, **crime and antisocial behaviour**, or **council tax and value for money**. Check their campaign or local Conservative website.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-conservative",
+          "title": "Conservative Party",
+          "url": "https://www.conservatives.com/"
+        }
+      ]
+    },
+    {
+      "question": "What are Joanna Kerslake's top three policy priorities as a Liberal Democrats candidate?",
+      "searchSteps": [
+        "Liberal Democrats: Liberal Democrat local priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Liberal Democrats** candidate, **Joanna Kerslake**'s priorities typically align with the Lib Dems' focus on **fairer voting and political reform**, **education and youth** (tuition, votes at 16), and **housing and environment**. Check their campaign or local Lib Dem site for their exact top three.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-libdem",
+          "title": "Liberal Democrats",
+          "url": "https://www.libdems.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Joanna Kerslake deliver Liberal Democrats promises in this area?",
+      "searchSteps": [
+        "Liberal Democrats: Lib Dem delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Joanna Kerslake** would deliver **Liberal Democrat** promises by championing affordable housing and planning reform, supporting schools and youth services, and pushing for greener transport and environmental action.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-libdem",
+          "title": "Liberal Democrats",
+          "url": "https://www.libdems.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Joanna Kerslake plan to change first if elected?",
+      "searchSteps": [
+        "Liberal Democrats: Lib Dem first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Joanna Kerslake** would likely prioritise **housing and planning**, **education and youth**, or **climate and transport**. Check their campaign or the local Liberal Democrat team.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-libdem",
+          "title": "Liberal Democrats",
+          "url": "https://www.libdems.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What are Ben Oyelaran's top three policy priorities as a Green Party candidate?",
+      "searchSteps": [
+        "Green: Green Party local priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "As a **Green Party** candidate, **Ben Oyelaran**'s priorities typically align with Greens' focus on **climate and environment** (net zero, green transport), **housing and inequality** (affordable housing, tenants' rights), and **public services** (NHS, schools, welfare). Check their campaign or local Green Party.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "How would Ben Oyelaran deliver Green Party promises in this area?",
+      "searchSteps": [
+        "Green: Green delivery in local government"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Ben Oyelaran** would deliver **Green Party** promises by pushing for greener transport and cycling, more affordable and sustainable housing, and stronger action on air quality and green spaces.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
+        }
+      ]
+    },
+    {
+      "question": "What does Ben Oyelaran plan to change first if elected?",
+      "searchSteps": [
+        "Green: Green first priorities"
+      ],
+      "sourceCount": 2,
+      "step6Response": "**Ben Oyelaran** would likely prioritise **climate and transport**, **housing and tenants' rights**, or **green spaces and biodiversity**. Check their campaign or the local Green Party.",
+      "step6Sources": [
+        {
+          "sourceId": "demo-green",
+          "title": "Green Party",
+          "url": "https://greenparty.org.uk/"
         }
       ]
     }
